@@ -1,0 +1,51 @@
+<h2>Mi Colección</h2>
+
+<!-- CAMBIO, tenias  un </div>  justo así puesto al final y pues dejaba los controles fuera del recuadro .panel
+<div id="controles-coleccion" class="panel"></div>
+-->
+<div id="controles-coleccion" class="panel">
+  <label>Valoración mínima:
+    <select id="filtro-valoracion">
+      <option value="0">Todas</option>
+      <option value="1">1 o más</option>
+      <option value="2">2 o más</option>
+      <option value="3">3 o más</option>
+      <option value="4">4 o más</option>
+      <option value="5">5</option>
+    </select>
+  </label>
+
+  <label>Ordenar por:
+    <select id="orden-campo">
+      <option value="nombre">Nombre</option>
+      <option value="valoracion">Valoración</option>
+    </select>
+  </label>
+  <!-- ADICIÓN 
+  El paso 2 dice de hacerlo ascendente y descendente y pues no esta xd
+  -->
+  <label>Dirección:
+    <select id="orden-direccion">
+      <option value="asc">Ascendente</option>
+      <option value="desc">Descendente</option>
+    </select>
+  </label>
+</div>
+
+<div class="coleccion-contenido">
+
+  <section id="items-coleccion" class="panel">
+    <h3>Items guardados</h3>
+    <div id="lista-coleccion">
+      <p>Todavía no has guardado ningún item.</p>
+    </div>
+  </section>
+
+  <div id="panel-coleccion" class="panel">
+    <h3>Item seleccionado</h3>
+    <div id="detalle-coleccion">
+      <p>Selecciona un item para ver sus propiedades.</p>
+    </div>
+  </div>
+
+</div>
