@@ -1,0 +1,4816 @@
+[
+  {
+    "apiId": "1",
+    "nombre": "bulbasaur",
+    "imagen": "/images/1.png",
+    "tipos": [
+      "grass",
+      "poison"
+    ],
+    "generacion": 1,
+    "primeraAparicion": "red",
+    "altura": 0.7,
+    "peso": 6.9
+  },
+  {
+    "apiId": "2",
+    "nombre": "ivysaur",
+    "imagen": "/images/2.png",
+    "tipos": [
+      "grass",
+      "poison"
+    ],
+    "generacion": 1,
+    "primeraAparicion": "red",
+    "altura": 1,
+    "peso": 13
+  },
+  {
+    "apiId": "3",
+    "nombre": "venusaur",
+    "imagen": "/images/3.png",
+    "tipos": [
+      "grass",
+      "poison"
+    ],
+    "generacion": 1,
+    "primeraAparicion": "red",
+    "altura": 2,
+    "peso": 100
+  },
+  {
+    "apiId": "4",
+    "nombre": "charmander",
+    "imagen": "/images/4.png",
+    "tipos": [
+      "fire"
+    ],
+    "generacion": 1,
+    "primeraAparicion": "red",
+    "altura": 0.6,
+    "peso": 8.5
+  },
+  {
+    "apiId": "5",
+    "nombre": "charmeleon",
+    "imagen": "/images/5.png",
+    "tipos": [
+      "fire"
+    ],
+    "generacion": 1,
+    "primeraAparicion": "red",
+    "altura": 1.1,
+    "peso": 19
+  },
+  {
+    "apiId": "6",
+    "nombre": "charizard",
+    "imagen": "/images/6.png",
+    "tipos": [
+      "fire",
+      "flying"
+    ],
+    "generacion": 1,
+    "primeraAparicion": "red",
+    "altura": 1.7,
+    "peso": 90.5
+  },
+  {
+    "apiId": "7",
+    "nombre": "squirtle",
+    "imagen": "/images/7.png",
+    "tipos": [
+      "water"
+    ],
+    "generacion": 1,
+    "primeraAparicion": "red",
+    "altura": 0.5,
+    "peso": 9
+  },
+  {
+    "apiId": "8",
+    "nombre": "wartortle",
+    "imagen": "/images/8.png",
+    "tipos": [
+      "water"
+    ],
+    "generacion": 1,
+    "primeraAparicion": "red",
+    "altura": 1,
+    "peso": 22.5
+  },
+  {
+    "apiId": "9",
+    "nombre": "blastoise",
+    "imagen": "/images/9.png",
+    "tipos": [
+      "water"
+    ],
+    "generacion": 1,
+    "primeraAparicion": "red",
+    "altura": 1.6,
+    "peso": 85.5
+  },
+  {
+    "apiId": "10",
+    "nombre": "caterpie",
+    "imagen": "/images/10.png",
+    "tipos": [
+      "bug"
+    ],
+    "generacion": 1,
+    "primeraAparicion": "red",
+    "altura": 0.3,
+    "peso": 2.9
+  },
+  {
+    "apiId": "11",
+    "nombre": "metapod",
+    "imagen": "/images/11.png",
+    "tipos": [
+      "bug"
+    ],
+    "generacion": 1,
+    "primeraAparicion": "red",
+    "altura": 0.7,
+    "peso": 9.9
+  },
+  {
+    "apiId": "12",
+    "nombre": "butterfree",
+    "imagen": "/images/12.png",
+    "tipos": [
+      "bug",
+      "flying"
+    ],
+    "generacion": 1,
+    "primeraAparicion": "red",
+    "altura": 1.1,
+    "peso": 32
+  },
+  {
+    "apiId": "13",
+    "nombre": "weedle",
+    "imagen": "/images/13.png",
+    "tipos": [
+      "bug",
+      "poison"
+    ],
+    "generacion": 1,
+    "primeraAparicion": "red",
+    "altura": 0.3,
+    "peso": 3.2
+  },
+  {
+    "apiId": "14",
+    "nombre": "kakuna",
+    "imagen": "/images/14.png",
+    "tipos": [
+      "bug",
+      "poison"
+    ],
+    "generacion": 1,
+    "primeraAparicion": "red",
+    "altura": 0.6,
+    "peso": 10
+  },
+  {
+    "apiId": "15",
+    "nombre": "beedrill",
+    "imagen": "/images/15.png",
+    "tipos": [
+      "bug",
+      "poison"
+    ],
+    "generacion": 1,
+    "primeraAparicion": "red",
+    "altura": 1,
+    "peso": 29.5
+  },
+  {
+    "apiId": "16",
+    "nombre": "pidgey",
+    "imagen": "/images/16.png",
+    "tipos": [
+      "normal",
+      "flying"
+    ],
+    "generacion": 1,
+    "primeraAparicion": "red",
+    "altura": 0.3,
+    "peso": 1.8
+  },
+  {
+    "apiId": "17",
+    "nombre": "pidgeotto",
+    "imagen": "/images/17.png",
+    "tipos": [
+      "normal",
+      "flying"
+    ],
+    "generacion": 1,
+    "primeraAparicion": "red",
+    "altura": 1.1,
+    "peso": 30
+  },
+  {
+    "apiId": "18",
+    "nombre": "pidgeot",
+    "imagen": "/images/18.png",
+    "tipos": [
+      "normal",
+      "flying"
+    ],
+    "generacion": 1,
+    "primeraAparicion": "red",
+    "altura": 1.5,
+    "peso": 39.5
+  },
+  {
+    "apiId": "19",
+    "nombre": "rattata",
+    "imagen": "/images/19.png",
+    "tipos": [
+      "normal"
+    ],
+    "generacion": 1,
+    "primeraAparicion": "red",
+    "altura": 0.3,
+    "peso": 3.5
+  },
+  {
+    "apiId": "20",
+    "nombre": "raticate",
+    "imagen": "/images/20.png",
+    "tipos": [
+      "normal"
+    ],
+    "generacion": 1,
+    "primeraAparicion": "red",
+    "altura": 0.7,
+    "peso": 18.5
+  },
+  {
+    "apiId": "21",
+    "nombre": "spearow",
+    "imagen": "/images/21.png",
+    "tipos": [
+      "normal",
+      "flying"
+    ],
+    "generacion": 1,
+    "primeraAparicion": "red",
+    "altura": 0.3,
+    "peso": 2
+  },
+  {
+    "apiId": "22",
+    "nombre": "fearow",
+    "imagen": "/images/22.png",
+    "tipos": [
+      "normal",
+      "flying"
+    ],
+    "generacion": 1,
+    "primeraAparicion": "red",
+    "altura": 1.2,
+    "peso": 38
+  },
+  {
+    "apiId": "23",
+    "nombre": "ekans",
+    "imagen": "/images/23.png",
+    "tipos": [
+      "poison"
+    ],
+    "generacion": 1,
+    "primeraAparicion": "red",
+    "altura": 2,
+    "peso": 6.9
+  },
+  {
+    "apiId": "24",
+    "nombre": "arbok",
+    "imagen": "/images/24.png",
+    "tipos": [
+      "poison"
+    ],
+    "generacion": 1,
+    "primeraAparicion": "red",
+    "altura": 3.5,
+    "peso": 65
+  },
+  {
+    "apiId": "25",
+    "nombre": "pikachu",
+    "imagen": "/images/25.png",
+    "tipos": [
+      "electric"
+    ],
+    "generacion": 1,
+    "primeraAparicion": "red",
+    "altura": 0.4,
+    "peso": 6
+  },
+  {
+    "apiId": "26",
+    "nombre": "raichu",
+    "imagen": "/images/26.png",
+    "tipos": [
+      "electric"
+    ],
+    "generacion": 1,
+    "primeraAparicion": "red",
+    "altura": 0.8,
+    "peso": 30
+  },
+  {
+    "apiId": "27",
+    "nombre": "sandshrew",
+    "imagen": "/images/27.png",
+    "tipos": [
+      "ground"
+    ],
+    "generacion": 1,
+    "primeraAparicion": "red",
+    "altura": 0.6,
+    "peso": 12
+  },
+  {
+    "apiId": "28",
+    "nombre": "sandslash",
+    "imagen": "/images/28.png",
+    "tipos": [
+      "ground"
+    ],
+    "generacion": 1,
+    "primeraAparicion": "red",
+    "altura": 1,
+    "peso": 29.5
+  },
+  {
+    "apiId": "29",
+    "nombre": "nidoran-f",
+    "imagen": "/images/29.png",
+    "tipos": [
+      "poison"
+    ],
+    "generacion": 1,
+    "primeraAparicion": "red",
+    "altura": 0.4,
+    "peso": 7
+  },
+  {
+    "apiId": "30",
+    "nombre": "nidorina",
+    "imagen": "/images/30.png",
+    "tipos": [
+      "poison"
+    ],
+    "generacion": 1,
+    "primeraAparicion": "red",
+    "altura": 0.8,
+    "peso": 20
+  },
+  {
+    "apiId": "31",
+    "nombre": "nidoqueen",
+    "imagen": "/images/31.png",
+    "tipos": [
+      "poison",
+      "ground"
+    ],
+    "generacion": 1,
+    "primeraAparicion": "red",
+    "altura": 1.3,
+    "peso": 60
+  },
+  {
+    "apiId": "32",
+    "nombre": "nidoran-m",
+    "imagen": "/images/32.png",
+    "tipos": [
+      "poison"
+    ],
+    "generacion": 1,
+    "primeraAparicion": "red",
+    "altura": 0.5,
+    "peso": 9
+  },
+  {
+    "apiId": "33",
+    "nombre": "nidorino",
+    "imagen": "/images/33.png",
+    "tipos": [
+      "poison"
+    ],
+    "generacion": 1,
+    "primeraAparicion": "red",
+    "altura": 0.9,
+    "peso": 19.5
+  },
+  {
+    "apiId": "34",
+    "nombre": "nidoking",
+    "imagen": "/images/34.png",
+    "tipos": [
+      "poison",
+      "ground"
+    ],
+    "generacion": 1,
+    "primeraAparicion": "red",
+    "altura": 1.4,
+    "peso": 62
+  },
+  {
+    "apiId": "35",
+    "nombre": "clefairy",
+    "imagen": "/images/35.png",
+    "tipos": [
+      "fairy"
+    ],
+    "generacion": 1,
+    "primeraAparicion": "red",
+    "altura": 0.6,
+    "peso": 7.5
+  },
+  {
+    "apiId": "36",
+    "nombre": "clefable",
+    "imagen": "/images/36.png",
+    "tipos": [
+      "fairy"
+    ],
+    "generacion": 1,
+    "primeraAparicion": "red",
+    "altura": 1.3,
+    "peso": 40
+  },
+  {
+    "apiId": "37",
+    "nombre": "vulpix",
+    "imagen": "/images/37.png",
+    "tipos": [
+      "fire"
+    ],
+    "generacion": 1,
+    "primeraAparicion": "red",
+    "altura": 0.6,
+    "peso": 9.9
+  },
+  {
+    "apiId": "38",
+    "nombre": "ninetales",
+    "imagen": "/images/38.png",
+    "tipos": [
+      "fire"
+    ],
+    "generacion": 1,
+    "primeraAparicion": "red",
+    "altura": 1.1,
+    "peso": 19.9
+  },
+  {
+    "apiId": "39",
+    "nombre": "jigglypuff",
+    "imagen": "/images/39.png",
+    "tipos": [
+      "normal",
+      "fairy"
+    ],
+    "generacion": 1,
+    "primeraAparicion": "red",
+    "altura": 0.5,
+    "peso": 5.5
+  },
+  {
+    "apiId": "40",
+    "nombre": "wigglytuff",
+    "imagen": "/images/40.png",
+    "tipos": [
+      "normal",
+      "fairy"
+    ],
+    "generacion": 1,
+    "primeraAparicion": "red",
+    "altura": 1,
+    "peso": 12
+  },
+  {
+    "apiId": "41",
+    "nombre": "zubat",
+    "imagen": "/images/41.png",
+    "tipos": [
+      "poison",
+      "flying"
+    ],
+    "generacion": 1,
+    "primeraAparicion": "red",
+    "altura": 0.8,
+    "peso": 7.5
+  },
+  {
+    "apiId": "42",
+    "nombre": "golbat",
+    "imagen": "/images/42.png",
+    "tipos": [
+      "poison",
+      "flying"
+    ],
+    "generacion": 1,
+    "primeraAparicion": "red",
+    "altura": 1.6,
+    "peso": 55
+  },
+  {
+    "apiId": "43",
+    "nombre": "oddish",
+    "imagen": "/images/43.png",
+    "tipos": [
+      "grass",
+      "poison"
+    ],
+    "generacion": 1,
+    "primeraAparicion": "red",
+    "altura": 0.5,
+    "peso": 5.4
+  },
+  {
+    "apiId": "44",
+    "nombre": "gloom",
+    "imagen": "/images/44.png",
+    "tipos": [
+      "grass",
+      "poison"
+    ],
+    "generacion": 1,
+    "primeraAparicion": "red",
+    "altura": 0.8,
+    "peso": 8.6
+  },
+  {
+    "apiId": "45",
+    "nombre": "vileplume",
+    "imagen": "/images/45.png",
+    "tipos": [
+      "grass",
+      "poison"
+    ],
+    "generacion": 1,
+    "primeraAparicion": "red",
+    "altura": 1.2,
+    "peso": 18.6
+  },
+  {
+    "apiId": "46",
+    "nombre": "paras",
+    "imagen": "/images/46.png",
+    "tipos": [
+      "bug",
+      "grass"
+    ],
+    "generacion": 1,
+    "primeraAparicion": "red",
+    "altura": 0.3,
+    "peso": 5.4
+  },
+  {
+    "apiId": "47",
+    "nombre": "parasect",
+    "imagen": "/images/47.png",
+    "tipos": [
+      "bug",
+      "grass"
+    ],
+    "generacion": 1,
+    "primeraAparicion": "red",
+    "altura": 1,
+    "peso": 29.5
+  },
+  {
+    "apiId": "48",
+    "nombre": "venonat",
+    "imagen": "/images/48.png",
+    "tipos": [
+      "bug",
+      "poison"
+    ],
+    "generacion": 1,
+    "primeraAparicion": "red",
+    "altura": 1,
+    "peso": 30
+  },
+  {
+    "apiId": "49",
+    "nombre": "venomoth",
+    "imagen": "/images/49.png",
+    "tipos": [
+      "bug",
+      "poison"
+    ],
+    "generacion": 1,
+    "primeraAparicion": "red",
+    "altura": 1.5,
+    "peso": 12.5
+  },
+  {
+    "apiId": "50",
+    "nombre": "diglett",
+    "imagen": "/images/50.png",
+    "tipos": [
+      "ground"
+    ],
+    "generacion": 1,
+    "primeraAparicion": "red",
+    "altura": 0.2,
+    "peso": 0.8
+  },
+  {
+    "apiId": "51",
+    "nombre": "dugtrio",
+    "imagen": "/images/51.png",
+    "tipos": [
+      "ground"
+    ],
+    "generacion": 1,
+    "primeraAparicion": "red",
+    "altura": 0.7,
+    "peso": 33.3
+  },
+  {
+    "apiId": "52",
+    "nombre": "meowth",
+    "imagen": "/images/52.png",
+    "tipos": [
+      "normal"
+    ],
+    "generacion": 1,
+    "primeraAparicion": "red",
+    "altura": 0.4,
+    "peso": 4.2
+  },
+  {
+    "apiId": "53",
+    "nombre": "persian",
+    "imagen": "/images/53.png",
+    "tipos": [
+      "normal"
+    ],
+    "generacion": 1,
+    "primeraAparicion": "red",
+    "altura": 1,
+    "peso": 32
+  },
+  {
+    "apiId": "54",
+    "nombre": "psyduck",
+    "imagen": "/images/54.png",
+    "tipos": [
+      "water"
+    ],
+    "generacion": 1,
+    "primeraAparicion": "red",
+    "altura": 0.8,
+    "peso": 19.6
+  },
+  {
+    "apiId": "55",
+    "nombre": "golduck",
+    "imagen": "/images/55.png",
+    "tipos": [
+      "water"
+    ],
+    "generacion": 1,
+    "primeraAparicion": "red",
+    "altura": 1.7,
+    "peso": 76.6
+  },
+  {
+    "apiId": "56",
+    "nombre": "mankey",
+    "imagen": "/images/56.png",
+    "tipos": [
+      "fighting"
+    ],
+    "generacion": 1,
+    "primeraAparicion": "red",
+    "altura": 0.5,
+    "peso": 28
+  },
+  {
+    "apiId": "57",
+    "nombre": "primeape",
+    "imagen": "/images/57.png",
+    "tipos": [
+      "fighting"
+    ],
+    "generacion": 1,
+    "primeraAparicion": "red",
+    "altura": 1,
+    "peso": 32
+  },
+  {
+    "apiId": "58",
+    "nombre": "growlithe",
+    "imagen": "/images/58.png",
+    "tipos": [
+      "fire"
+    ],
+    "generacion": 1,
+    "primeraAparicion": "red",
+    "altura": 0.7,
+    "peso": 19
+  },
+  {
+    "apiId": "59",
+    "nombre": "arcanine",
+    "imagen": "/images/59.png",
+    "tipos": [
+      "fire"
+    ],
+    "generacion": 1,
+    "primeraAparicion": "red",
+    "altura": 1.9,
+    "peso": 155
+  },
+  {
+    "apiId": "60",
+    "nombre": "poliwag",
+    "imagen": "/images/60.png",
+    "tipos": [
+      "water"
+    ],
+    "generacion": 1,
+    "primeraAparicion": "red",
+    "altura": 0.6,
+    "peso": 12.4
+  },
+  {
+    "apiId": "61",
+    "nombre": "poliwhirl",
+    "imagen": "/images/61.png",
+    "tipos": [
+      "water"
+    ],
+    "generacion": 1,
+    "primeraAparicion": "red",
+    "altura": 1,
+    "peso": 20
+  },
+  {
+    "apiId": "62",
+    "nombre": "poliwrath",
+    "imagen": "/images/62.png",
+    "tipos": [
+      "water",
+      "fighting"
+    ],
+    "generacion": 1,
+    "primeraAparicion": "red",
+    "altura": 1.3,
+    "peso": 54
+  },
+  {
+    "apiId": "63",
+    "nombre": "abra",
+    "imagen": "/images/63.png",
+    "tipos": [
+      "psychic"
+    ],
+    "generacion": 1,
+    "primeraAparicion": "red",
+    "altura": 0.9,
+    "peso": 19.5
+  },
+  {
+    "apiId": "64",
+    "nombre": "kadabra",
+    "imagen": "/images/64.png",
+    "tipos": [
+      "psychic"
+    ],
+    "generacion": 1,
+    "primeraAparicion": "red",
+    "altura": 1.3,
+    "peso": 56.5
+  },
+  {
+    "apiId": "65",
+    "nombre": "alakazam",
+    "imagen": "/images/65.png",
+    "tipos": [
+      "psychic"
+    ],
+    "generacion": 1,
+    "primeraAparicion": "red",
+    "altura": 1.5,
+    "peso": 48
+  },
+  {
+    "apiId": "66",
+    "nombre": "machop",
+    "imagen": "/images/66.png",
+    "tipos": [
+      "fighting"
+    ],
+    "generacion": 1,
+    "primeraAparicion": "red",
+    "altura": 0.8,
+    "peso": 19.5
+  },
+  {
+    "apiId": "67",
+    "nombre": "machoke",
+    "imagen": "/images/67.png",
+    "tipos": [
+      "fighting"
+    ],
+    "generacion": 1,
+    "primeraAparicion": "red",
+    "altura": 1.5,
+    "peso": 70.5
+  },
+  {
+    "apiId": "68",
+    "nombre": "machamp",
+    "imagen": "/images/68.png",
+    "tipos": [
+      "fighting"
+    ],
+    "generacion": 1,
+    "primeraAparicion": "red",
+    "altura": 1.6,
+    "peso": 130
+  },
+  {
+    "apiId": "69",
+    "nombre": "bellsprout",
+    "imagen": "/images/69.png",
+    "tipos": [
+      "grass",
+      "poison"
+    ],
+    "generacion": 1,
+    "primeraAparicion": "red",
+    "altura": 0.7,
+    "peso": 4
+  },
+  {
+    "apiId": "70",
+    "nombre": "weepinbell",
+    "imagen": "/images/70.png",
+    "tipos": [
+      "grass",
+      "poison"
+    ],
+    "generacion": 1,
+    "primeraAparicion": "red",
+    "altura": 1,
+    "peso": 6.4
+  },
+  {
+    "apiId": "71",
+    "nombre": "victreebel",
+    "imagen": "/images/71.png",
+    "tipos": [
+      "grass",
+      "poison"
+    ],
+    "generacion": 1,
+    "primeraAparicion": "red",
+    "altura": 1.7,
+    "peso": 15.5
+  },
+  {
+    "apiId": "72",
+    "nombre": "tentacool",
+    "imagen": "/images/72.png",
+    "tipos": [
+      "water",
+      "poison"
+    ],
+    "generacion": 1,
+    "primeraAparicion": "red",
+    "altura": 0.9,
+    "peso": 45.5
+  },
+  {
+    "apiId": "73",
+    "nombre": "tentacruel",
+    "imagen": "/images/73.png",
+    "tipos": [
+      "water",
+      "poison"
+    ],
+    "generacion": 1,
+    "primeraAparicion": "red",
+    "altura": 1.6,
+    "peso": 55
+  },
+  {
+    "apiId": "74",
+    "nombre": "geodude",
+    "imagen": "/images/74.png",
+    "tipos": [
+      "rock",
+      "ground"
+    ],
+    "generacion": 1,
+    "primeraAparicion": "red",
+    "altura": 0.4,
+    "peso": 20
+  },
+  {
+    "apiId": "75",
+    "nombre": "graveler",
+    "imagen": "/images/75.png",
+    "tipos": [
+      "rock",
+      "ground"
+    ],
+    "generacion": 1,
+    "primeraAparicion": "red",
+    "altura": 1,
+    "peso": 105
+  },
+  {
+    "apiId": "76",
+    "nombre": "golem",
+    "imagen": "/images/76.png",
+    "tipos": [
+      "rock",
+      "ground"
+    ],
+    "generacion": 1,
+    "primeraAparicion": "red",
+    "altura": 1.4,
+    "peso": 300
+  },
+  {
+    "apiId": "77",
+    "nombre": "ponyta",
+    "imagen": "/images/77.png",
+    "tipos": [
+      "fire"
+    ],
+    "generacion": 1,
+    "primeraAparicion": "red",
+    "altura": 1,
+    "peso": 30
+  },
+  {
+    "apiId": "78",
+    "nombre": "rapidash",
+    "imagen": "/images/78.png",
+    "tipos": [
+      "fire"
+    ],
+    "generacion": 1,
+    "primeraAparicion": "red",
+    "altura": 1.7,
+    "peso": 95
+  },
+  {
+    "apiId": "79",
+    "nombre": "slowpoke",
+    "imagen": "/images/79.png",
+    "tipos": [
+      "water",
+      "psychic"
+    ],
+    "generacion": 1,
+    "primeraAparicion": "red",
+    "altura": 1.2,
+    "peso": 36
+  },
+  {
+    "apiId": "80",
+    "nombre": "slowbro",
+    "imagen": "/images/80.png",
+    "tipos": [
+      "water",
+      "psychic"
+    ],
+    "generacion": 1,
+    "primeraAparicion": "red",
+    "altura": 1.6,
+    "peso": 78.5
+  },
+  {
+    "apiId": "81",
+    "nombre": "magnemite",
+    "imagen": "/images/81.png",
+    "tipos": [
+      "electric",
+      "steel"
+    ],
+    "generacion": 1,
+    "primeraAparicion": "red",
+    "altura": 0.3,
+    "peso": 6
+  },
+  {
+    "apiId": "82",
+    "nombre": "magneton",
+    "imagen": "/images/82.png",
+    "tipos": [
+      "electric",
+      "steel"
+    ],
+    "generacion": 1,
+    "primeraAparicion": "red",
+    "altura": 1,
+    "peso": 60
+  },
+  {
+    "apiId": "83",
+    "nombre": "farfetchd",
+    "imagen": "/images/83.png",
+    "tipos": [
+      "normal",
+      "flying"
+    ],
+    "generacion": 1,
+    "primeraAparicion": "red",
+    "altura": 0.8,
+    "peso": 15
+  },
+  {
+    "apiId": "84",
+    "nombre": "doduo",
+    "imagen": "/images/84.png",
+    "tipos": [
+      "normal",
+      "flying"
+    ],
+    "generacion": 1,
+    "primeraAparicion": "red",
+    "altura": 1.4,
+    "peso": 39.2
+  },
+  {
+    "apiId": "85",
+    "nombre": "dodrio",
+    "imagen": "/images/85.png",
+    "tipos": [
+      "normal",
+      "flying"
+    ],
+    "generacion": 1,
+    "primeraAparicion": "red",
+    "altura": 1.8,
+    "peso": 85.2
+  },
+  {
+    "apiId": "86",
+    "nombre": "seel",
+    "imagen": "/images/86.png",
+    "tipos": [
+      "water"
+    ],
+    "generacion": 1,
+    "primeraAparicion": "red",
+    "altura": 1.1,
+    "peso": 90
+  },
+  {
+    "apiId": "87",
+    "nombre": "dewgong",
+    "imagen": "/images/87.png",
+    "tipos": [
+      "water",
+      "ice"
+    ],
+    "generacion": 1,
+    "primeraAparicion": "red",
+    "altura": 1.7,
+    "peso": 120
+  },
+  {
+    "apiId": "88",
+    "nombre": "grimer",
+    "imagen": "/images/88.png",
+    "tipos": [
+      "poison"
+    ],
+    "generacion": 1,
+    "primeraAparicion": "red",
+    "altura": 0.9,
+    "peso": 30
+  },
+  {
+    "apiId": "89",
+    "nombre": "muk",
+    "imagen": "/images/89.png",
+    "tipos": [
+      "poison"
+    ],
+    "generacion": 1,
+    "primeraAparicion": "red",
+    "altura": 1.2,
+    "peso": 30
+  },
+  {
+    "apiId": "90",
+    "nombre": "shellder",
+    "imagen": "/images/90.png",
+    "tipos": [
+      "water"
+    ],
+    "generacion": 1,
+    "primeraAparicion": "red",
+    "altura": 0.3,
+    "peso": 4
+  },
+  {
+    "apiId": "91",
+    "nombre": "cloyster",
+    "imagen": "/images/91.png",
+    "tipos": [
+      "water",
+      "ice"
+    ],
+    "generacion": 1,
+    "primeraAparicion": "red",
+    "altura": 1.5,
+    "peso": 132.5
+  },
+  {
+    "apiId": "92",
+    "nombre": "gastly",
+    "imagen": "/images/92.png",
+    "tipos": [
+      "ghost",
+      "poison"
+    ],
+    "generacion": 1,
+    "primeraAparicion": "red",
+    "altura": 1.3,
+    "peso": 0.1
+  },
+  {
+    "apiId": "93",
+    "nombre": "haunter",
+    "imagen": "/images/93.png",
+    "tipos": [
+      "ghost",
+      "poison"
+    ],
+    "generacion": 1,
+    "primeraAparicion": "red",
+    "altura": 1.6,
+    "peso": 0.1
+  },
+  {
+    "apiId": "94",
+    "nombre": "gengar",
+    "imagen": "/images/94.png",
+    "tipos": [
+      "ghost",
+      "poison"
+    ],
+    "generacion": 1,
+    "primeraAparicion": "red",
+    "altura": 1.5,
+    "peso": 40.5
+  },
+  {
+    "apiId": "95",
+    "nombre": "onix",
+    "imagen": "/images/95.png",
+    "tipos": [
+      "rock",
+      "ground"
+    ],
+    "generacion": 1,
+    "primeraAparicion": "red",
+    "altura": 8.8,
+    "peso": 210
+  },
+  {
+    "apiId": "96",
+    "nombre": "drowzee",
+    "imagen": "/images/96.png",
+    "tipos": [
+      "psychic"
+    ],
+    "generacion": 1,
+    "primeraAparicion": "red",
+    "altura": 1,
+    "peso": 32.4
+  },
+  {
+    "apiId": "97",
+    "nombre": "hypno",
+    "imagen": "/images/97.png",
+    "tipos": [
+      "psychic"
+    ],
+    "generacion": 1,
+    "primeraAparicion": "red",
+    "altura": 1.6,
+    "peso": 75.6
+  },
+  {
+    "apiId": "98",
+    "nombre": "krabby",
+    "imagen": "/images/98.png",
+    "tipos": [
+      "water"
+    ],
+    "generacion": 1,
+    "primeraAparicion": "red",
+    "altura": 0.4,
+    "peso": 6.5
+  },
+  {
+    "apiId": "99",
+    "nombre": "kingler",
+    "imagen": "/images/99.png",
+    "tipos": [
+      "water"
+    ],
+    "generacion": 1,
+    "primeraAparicion": "red",
+    "altura": 1.3,
+    "peso": 60
+  },
+  {
+    "apiId": "100",
+    "nombre": "voltorb",
+    "imagen": "/images/100.png",
+    "tipos": [
+      "electric"
+    ],
+    "generacion": 1,
+    "primeraAparicion": "red",
+    "altura": 0.5,
+    "peso": 10.4
+  },
+  {
+    "apiId": "101",
+    "nombre": "electrode",
+    "imagen": "/images/101.png",
+    "tipos": [
+      "electric"
+    ],
+    "generacion": 1,
+    "primeraAparicion": "red",
+    "altura": 1.2,
+    "peso": 66.6
+  },
+  {
+    "apiId": "102",
+    "nombre": "exeggcute",
+    "imagen": "/images/102.png",
+    "tipos": [
+      "grass",
+      "psychic"
+    ],
+    "generacion": 1,
+    "primeraAparicion": "red",
+    "altura": 0.4,
+    "peso": 2.5
+  },
+  {
+    "apiId": "103",
+    "nombre": "exeggutor",
+    "imagen": "/images/103.png",
+    "tipos": [
+      "grass",
+      "psychic"
+    ],
+    "generacion": 1,
+    "primeraAparicion": "red",
+    "altura": 2,
+    "peso": 120
+  },
+  {
+    "apiId": "104",
+    "nombre": "cubone",
+    "imagen": "/images/104.png",
+    "tipos": [
+      "ground"
+    ],
+    "generacion": 1,
+    "primeraAparicion": "red",
+    "altura": 0.4,
+    "peso": 6.5
+  },
+  {
+    "apiId": "105",
+    "nombre": "marowak",
+    "imagen": "/images/105.png",
+    "tipos": [
+      "ground"
+    ],
+    "generacion": 1,
+    "primeraAparicion": "red",
+    "altura": 1,
+    "peso": 45
+  },
+  {
+    "apiId": "106",
+    "nombre": "hitmonlee",
+    "imagen": "/images/106.png",
+    "tipos": [
+      "fighting"
+    ],
+    "generacion": 1,
+    "primeraAparicion": "red",
+    "altura": 1.5,
+    "peso": 49.8
+  },
+  {
+    "apiId": "107",
+    "nombre": "hitmonchan",
+    "imagen": "/images/107.png",
+    "tipos": [
+      "fighting"
+    ],
+    "generacion": 1,
+    "primeraAparicion": "red",
+    "altura": 1.4,
+    "peso": 50.2
+  },
+  {
+    "apiId": "108",
+    "nombre": "lickitung",
+    "imagen": "/images/108.png",
+    "tipos": [
+      "normal"
+    ],
+    "generacion": 1,
+    "primeraAparicion": "red",
+    "altura": 1.2,
+    "peso": 65.5
+  },
+  {
+    "apiId": "109",
+    "nombre": "koffing",
+    "imagen": "/images/109.png",
+    "tipos": [
+      "poison"
+    ],
+    "generacion": 1,
+    "primeraAparicion": "red",
+    "altura": 0.6,
+    "peso": 1
+  },
+  {
+    "apiId": "110",
+    "nombre": "weezing",
+    "imagen": "/images/110.png",
+    "tipos": [
+      "poison"
+    ],
+    "generacion": 1,
+    "primeraAparicion": "red",
+    "altura": 1.2,
+    "peso": 9.5
+  },
+  {
+    "apiId": "111",
+    "nombre": "rhyhorn",
+    "imagen": "/images/111.png",
+    "tipos": [
+      "ground",
+      "rock"
+    ],
+    "generacion": 1,
+    "primeraAparicion": "red",
+    "altura": 1,
+    "peso": 115
+  },
+  {
+    "apiId": "112",
+    "nombre": "rhydon",
+    "imagen": "/images/112.png",
+    "tipos": [
+      "ground",
+      "rock"
+    ],
+    "generacion": 1,
+    "primeraAparicion": "red",
+    "altura": 1.9,
+    "peso": 120
+  },
+  {
+    "apiId": "113",
+    "nombre": "chansey",
+    "imagen": "/images/113.png",
+    "tipos": [
+      "normal"
+    ],
+    "generacion": 1,
+    "primeraAparicion": "red",
+    "altura": 1.1,
+    "peso": 34.6
+  },
+  {
+    "apiId": "114",
+    "nombre": "tangela",
+    "imagen": "/images/114.png",
+    "tipos": [
+      "grass"
+    ],
+    "generacion": 1,
+    "primeraAparicion": "red",
+    "altura": 1,
+    "peso": 35
+  },
+  {
+    "apiId": "115",
+    "nombre": "kangaskhan",
+    "imagen": "/images/115.png",
+    "tipos": [
+      "normal"
+    ],
+    "generacion": 1,
+    "primeraAparicion": "red",
+    "altura": 2.2,
+    "peso": 80
+  },
+  {
+    "apiId": "116",
+    "nombre": "horsea",
+    "imagen": "/images/116.png",
+    "tipos": [
+      "water"
+    ],
+    "generacion": 1,
+    "primeraAparicion": "red",
+    "altura": 0.4,
+    "peso": 8
+  },
+  {
+    "apiId": "117",
+    "nombre": "seadra",
+    "imagen": "/images/117.png",
+    "tipos": [
+      "water"
+    ],
+    "generacion": 1,
+    "primeraAparicion": "red",
+    "altura": 1.2,
+    "peso": 25
+  },
+  {
+    "apiId": "118",
+    "nombre": "goldeen",
+    "imagen": "/images/118.png",
+    "tipos": [
+      "water"
+    ],
+    "generacion": 1,
+    "primeraAparicion": "red",
+    "altura": 0.6,
+    "peso": 15
+  },
+  {
+    "apiId": "119",
+    "nombre": "seaking",
+    "imagen": "/images/119.png",
+    "tipos": [
+      "water"
+    ],
+    "generacion": 1,
+    "primeraAparicion": "red",
+    "altura": 1.3,
+    "peso": 39
+  },
+  {
+    "apiId": "120",
+    "nombre": "staryu",
+    "imagen": "/images/120.png",
+    "tipos": [
+      "water"
+    ],
+    "generacion": 1,
+    "primeraAparicion": "red",
+    "altura": 0.8,
+    "peso": 34.5
+  },
+  {
+    "apiId": "121",
+    "nombre": "starmie",
+    "imagen": "/images/121.png",
+    "tipos": [
+      "water",
+      "psychic"
+    ],
+    "generacion": 1,
+    "primeraAparicion": "red",
+    "altura": 1.1,
+    "peso": 80
+  },
+  {
+    "apiId": "122",
+    "nombre": "mr-mime",
+    "imagen": "/images/122.png",
+    "tipos": [
+      "psychic",
+      "fairy"
+    ],
+    "generacion": 1,
+    "primeraAparicion": "red",
+    "altura": 1.3,
+    "peso": 54.5
+  },
+  {
+    "apiId": "123",
+    "nombre": "scyther",
+    "imagen": "/images/123.png",
+    "tipos": [
+      "bug",
+      "flying"
+    ],
+    "generacion": 1,
+    "primeraAparicion": "red",
+    "altura": 1.5,
+    "peso": 56
+  },
+  {
+    "apiId": "124",
+    "nombre": "jynx",
+    "imagen": "/images/124.png",
+    "tipos": [
+      "ice",
+      "psychic"
+    ],
+    "generacion": 1,
+    "primeraAparicion": "red",
+    "altura": 1.4,
+    "peso": 40.6
+  },
+  {
+    "apiId": "125",
+    "nombre": "electabuzz",
+    "imagen": "/images/125.png",
+    "tipos": [
+      "electric"
+    ],
+    "generacion": 1,
+    "primeraAparicion": "red",
+    "altura": 1.1,
+    "peso": 30
+  },
+  {
+    "apiId": "126",
+    "nombre": "magmar",
+    "imagen": "/images/126.png",
+    "tipos": [
+      "fire"
+    ],
+    "generacion": 1,
+    "primeraAparicion": "red",
+    "altura": 1.3,
+    "peso": 44.5
+  },
+  {
+    "apiId": "127",
+    "nombre": "pinsir",
+    "imagen": "/images/127.png",
+    "tipos": [
+      "bug"
+    ],
+    "generacion": 1,
+    "primeraAparicion": "red",
+    "altura": 1.5,
+    "peso": 55
+  },
+  {
+    "apiId": "128",
+    "nombre": "tauros",
+    "imagen": "/images/128.png",
+    "tipos": [
+      "normal"
+    ],
+    "generacion": 1,
+    "primeraAparicion": "red",
+    "altura": 1.4,
+    "peso": 88.4
+  },
+  {
+    "apiId": "129",
+    "nombre": "magikarp",
+    "imagen": "/images/129.png",
+    "tipos": [
+      "water"
+    ],
+    "generacion": 1,
+    "primeraAparicion": "red",
+    "altura": 0.9,
+    "peso": 10
+  },
+  {
+    "apiId": "130",
+    "nombre": "gyarados",
+    "imagen": "/images/130.png",
+    "tipos": [
+      "water",
+      "flying"
+    ],
+    "generacion": 1,
+    "primeraAparicion": "red",
+    "altura": 6.5,
+    "peso": 235
+  },
+  {
+    "apiId": "131",
+    "nombre": "lapras",
+    "imagen": "/images/131.png",
+    "tipos": [
+      "water",
+      "ice"
+    ],
+    "generacion": 1,
+    "primeraAparicion": "red",
+    "altura": 2.5,
+    "peso": 220
+  },
+  {
+    "apiId": "132",
+    "nombre": "ditto",
+    "imagen": "/images/132.png",
+    "tipos": [
+      "normal"
+    ],
+    "generacion": 1,
+    "primeraAparicion": "red",
+    "altura": 0.3,
+    "peso": 4
+  },
+  {
+    "apiId": "133",
+    "nombre": "eevee",
+    "imagen": "/images/133.png",
+    "tipos": [
+      "normal"
+    ],
+    "generacion": 1,
+    "primeraAparicion": "red",
+    "altura": 0.3,
+    "peso": 6.5
+  },
+  {
+    "apiId": "134",
+    "nombre": "vaporeon",
+    "imagen": "/images/134.png",
+    "tipos": [
+      "water"
+    ],
+    "generacion": 1,
+    "primeraAparicion": "red",
+    "altura": 1,
+    "peso": 29
+  },
+  {
+    "apiId": "135",
+    "nombre": "jolteon",
+    "imagen": "/images/135.png",
+    "tipos": [
+      "electric"
+    ],
+    "generacion": 1,
+    "primeraAparicion": "red",
+    "altura": 0.8,
+    "peso": 24.5
+  },
+  {
+    "apiId": "136",
+    "nombre": "flareon",
+    "imagen": "/images/136.png",
+    "tipos": [
+      "fire"
+    ],
+    "generacion": 1,
+    "primeraAparicion": "red",
+    "altura": 0.9,
+    "peso": 25
+  },
+  {
+    "apiId": "137",
+    "nombre": "porygon",
+    "imagen": "/images/137.png",
+    "tipos": [
+      "normal"
+    ],
+    "generacion": 1,
+    "primeraAparicion": "red",
+    "altura": 0.8,
+    "peso": 36.5
+  },
+  {
+    "apiId": "138",
+    "nombre": "omanyte",
+    "imagen": "/images/138.png",
+    "tipos": [
+      "rock",
+      "water"
+    ],
+    "generacion": 1,
+    "primeraAparicion": "red",
+    "altura": 0.4,
+    "peso": 7.5
+  },
+  {
+    "apiId": "139",
+    "nombre": "omastar",
+    "imagen": "/images/139.png",
+    "tipos": [
+      "rock",
+      "water"
+    ],
+    "generacion": 1,
+    "primeraAparicion": "red",
+    "altura": 1,
+    "peso": 35
+  },
+  {
+    "apiId": "140",
+    "nombre": "kabuto",
+    "imagen": "/images/140.png",
+    "tipos": [
+      "rock",
+      "water"
+    ],
+    "generacion": 1,
+    "primeraAparicion": "red",
+    "altura": 0.5,
+    "peso": 11.5
+  },
+  {
+    "apiId": "141",
+    "nombre": "kabutops",
+    "imagen": "/images/141.png",
+    "tipos": [
+      "rock",
+      "water"
+    ],
+    "generacion": 1,
+    "primeraAparicion": "red",
+    "altura": 1.3,
+    "peso": 40.5
+  },
+  {
+    "apiId": "142",
+    "nombre": "aerodactyl",
+    "imagen": "/images/142.png",
+    "tipos": [
+      "rock",
+      "flying"
+    ],
+    "generacion": 1,
+    "primeraAparicion": "red",
+    "altura": 1.8,
+    "peso": 59
+  },
+  {
+    "apiId": "143",
+    "nombre": "snorlax",
+    "imagen": "/images/143.png",
+    "tipos": [
+      "normal"
+    ],
+    "generacion": 1,
+    "primeraAparicion": "red",
+    "altura": 2.1,
+    "peso": 460
+  },
+  {
+    "apiId": "144",
+    "nombre": "articuno",
+    "imagen": "/images/144.png",
+    "tipos": [
+      "ice",
+      "flying"
+    ],
+    "generacion": 1,
+    "primeraAparicion": "red",
+    "altura": 1.7,
+    "peso": 55.4
+  },
+  {
+    "apiId": "145",
+    "nombre": "zapdos",
+    "imagen": "/images/145.png",
+    "tipos": [
+      "electric",
+      "flying"
+    ],
+    "generacion": 1,
+    "primeraAparicion": "red",
+    "altura": 1.6,
+    "peso": 52.6
+  },
+  {
+    "apiId": "146",
+    "nombre": "moltres",
+    "imagen": "/images/146.png",
+    "tipos": [
+      "fire",
+      "flying"
+    ],
+    "generacion": 1,
+    "primeraAparicion": "red",
+    "altura": 2,
+    "peso": 60
+  },
+  {
+    "apiId": "147",
+    "nombre": "dratini",
+    "imagen": "/images/147.png",
+    "tipos": [
+      "dragon"
+    ],
+    "generacion": 1,
+    "primeraAparicion": "red",
+    "altura": 1.8,
+    "peso": 3.3
+  },
+  {
+    "apiId": "148",
+    "nombre": "dragonair",
+    "imagen": "/images/148.png",
+    "tipos": [
+      "dragon"
+    ],
+    "generacion": 1,
+    "primeraAparicion": "red",
+    "altura": 4,
+    "peso": 16.5
+  },
+  {
+    "apiId": "149",
+    "nombre": "dragonite",
+    "imagen": "/images/149.png",
+    "tipos": [
+      "dragon",
+      "flying"
+    ],
+    "generacion": 1,
+    "primeraAparicion": "red",
+    "altura": 2.2,
+    "peso": 210
+  },
+  {
+    "apiId": "150",
+    "nombre": "mewtwo",
+    "imagen": "/images/150.png",
+    "tipos": [
+      "psychic"
+    ],
+    "generacion": 1,
+    "primeraAparicion": "red",
+    "altura": 2,
+    "peso": 122
+  },
+  {
+    "apiId": "151",
+    "nombre": "mew",
+    "imagen": "/images/151.png",
+    "tipos": [
+      "psychic"
+    ],
+    "generacion": 1,
+    "primeraAparicion": "red",
+    "altura": 0.4,
+    "peso": 4
+  },
+  {
+    "apiId": "152",
+    "nombre": "chikorita",
+    "imagen": "/images/152.png",
+    "tipos": [
+      "grass"
+    ],
+    "generacion": 2,
+    "primeraAparicion": "gold",
+    "altura": 0.9,
+    "peso": 6.4
+  },
+  {
+    "apiId": "153",
+    "nombre": "bayleef",
+    "imagen": "/images/153.png",
+    "tipos": [
+      "grass"
+    ],
+    "generacion": 2,
+    "primeraAparicion": "gold",
+    "altura": 1.2,
+    "peso": 15.8
+  },
+  {
+    "apiId": "154",
+    "nombre": "meganium",
+    "imagen": "/images/154.png",
+    "tipos": [
+      "grass"
+    ],
+    "generacion": 2,
+    "primeraAparicion": "gold",
+    "altura": 1.8,
+    "peso": 100.5
+  },
+  {
+    "apiId": "155",
+    "nombre": "cyndaquil",
+    "imagen": "/images/155.png",
+    "tipos": [
+      "fire"
+    ],
+    "generacion": 2,
+    "primeraAparicion": "gold",
+    "altura": 0.5,
+    "peso": 7.9
+  },
+  {
+    "apiId": "156",
+    "nombre": "quilava",
+    "imagen": "/images/156.png",
+    "tipos": [
+      "fire"
+    ],
+    "generacion": 2,
+    "primeraAparicion": "gold",
+    "altura": 0.9,
+    "peso": 19
+  },
+  {
+    "apiId": "157",
+    "nombre": "typhlosion",
+    "imagen": "/images/157.png",
+    "tipos": [
+      "fire"
+    ],
+    "generacion": 2,
+    "primeraAparicion": "gold",
+    "altura": 1.7,
+    "peso": 79.5
+  },
+  {
+    "apiId": "158",
+    "nombre": "totodile",
+    "imagen": "/images/158.png",
+    "tipos": [
+      "water"
+    ],
+    "generacion": 2,
+    "primeraAparicion": "gold",
+    "altura": 0.6,
+    "peso": 9.5
+  },
+  {
+    "apiId": "159",
+    "nombre": "croconaw",
+    "imagen": "/images/159.png",
+    "tipos": [
+      "water"
+    ],
+    "generacion": 2,
+    "primeraAparicion": "gold",
+    "altura": 1.1,
+    "peso": 25
+  },
+  {
+    "apiId": "160",
+    "nombre": "feraligatr",
+    "imagen": "/images/160.png",
+    "tipos": [
+      "water"
+    ],
+    "generacion": 2,
+    "primeraAparicion": "gold",
+    "altura": 2.3,
+    "peso": 88.8
+  },
+  {
+    "apiId": "161",
+    "nombre": "sentret",
+    "imagen": "/images/161.png",
+    "tipos": [
+      "normal"
+    ],
+    "generacion": 2,
+    "primeraAparicion": "gold",
+    "altura": 0.8,
+    "peso": 6
+  },
+  {
+    "apiId": "162",
+    "nombre": "furret",
+    "imagen": "/images/162.png",
+    "tipos": [
+      "normal"
+    ],
+    "generacion": 2,
+    "primeraAparicion": "gold",
+    "altura": 1.8,
+    "peso": 32.5
+  },
+  {
+    "apiId": "163",
+    "nombre": "hoothoot",
+    "imagen": "/images/163.png",
+    "tipos": [
+      "normal",
+      "flying"
+    ],
+    "generacion": 2,
+    "primeraAparicion": "gold",
+    "altura": 0.7,
+    "peso": 21.2
+  },
+  {
+    "apiId": "164",
+    "nombre": "noctowl",
+    "imagen": "/images/164.png",
+    "tipos": [
+      "normal",
+      "flying"
+    ],
+    "generacion": 2,
+    "primeraAparicion": "gold",
+    "altura": 1.6,
+    "peso": 40.8
+  },
+  {
+    "apiId": "165",
+    "nombre": "ledyba",
+    "imagen": "/images/165.png",
+    "tipos": [
+      "bug",
+      "flying"
+    ],
+    "generacion": 2,
+    "primeraAparicion": "gold",
+    "altura": 1,
+    "peso": 10.8
+  },
+  {
+    "apiId": "166",
+    "nombre": "ledian",
+    "imagen": "/images/166.png",
+    "tipos": [
+      "bug",
+      "flying"
+    ],
+    "generacion": 2,
+    "primeraAparicion": "gold",
+    "altura": 1.4,
+    "peso": 35.6
+  },
+  {
+    "apiId": "167",
+    "nombre": "spinarak",
+    "imagen": "/images/167.png",
+    "tipos": [
+      "bug",
+      "poison"
+    ],
+    "generacion": 2,
+    "primeraAparicion": "gold",
+    "altura": 0.5,
+    "peso": 8.5
+  },
+  {
+    "apiId": "168",
+    "nombre": "ariados",
+    "imagen": "/images/168.png",
+    "tipos": [
+      "bug",
+      "poison"
+    ],
+    "generacion": 2,
+    "primeraAparicion": "gold",
+    "altura": 1.1,
+    "peso": 33.5
+  },
+  {
+    "apiId": "169",
+    "nombre": "crobat",
+    "imagen": "/images/169.png",
+    "tipos": [
+      "poison",
+      "flying"
+    ],
+    "generacion": 2,
+    "primeraAparicion": "gold",
+    "altura": 1.8,
+    "peso": 75
+  },
+  {
+    "apiId": "170",
+    "nombre": "chinchou",
+    "imagen": "/images/170.png",
+    "tipos": [
+      "water",
+      "electric"
+    ],
+    "generacion": 2,
+    "primeraAparicion": "gold",
+    "altura": 0.5,
+    "peso": 12
+  },
+  {
+    "apiId": "171",
+    "nombre": "lanturn",
+    "imagen": "/images/171.png",
+    "tipos": [
+      "water",
+      "electric"
+    ],
+    "generacion": 2,
+    "primeraAparicion": "gold",
+    "altura": 1.2,
+    "peso": 22.5
+  },
+  {
+    "apiId": "172",
+    "nombre": "pichu",
+    "imagen": "/images/172.png",
+    "tipos": [
+      "electric"
+    ],
+    "generacion": 2,
+    "primeraAparicion": "gold",
+    "altura": 0.3,
+    "peso": 2
+  },
+  {
+    "apiId": "173",
+    "nombre": "cleffa",
+    "imagen": "/images/173.png",
+    "tipos": [
+      "fairy"
+    ],
+    "generacion": 2,
+    "primeraAparicion": "gold",
+    "altura": 0.3,
+    "peso": 3
+  },
+  {
+    "apiId": "174",
+    "nombre": "igglybuff",
+    "imagen": "/images/174.png",
+    "tipos": [
+      "normal",
+      "fairy"
+    ],
+    "generacion": 2,
+    "primeraAparicion": "gold",
+    "altura": 0.3,
+    "peso": 1
+  },
+  {
+    "apiId": "175",
+    "nombre": "togepi",
+    "imagen": "/images/175.png",
+    "tipos": [
+      "fairy"
+    ],
+    "generacion": 2,
+    "primeraAparicion": "gold",
+    "altura": 0.3,
+    "peso": 1.5
+  },
+  {
+    "apiId": "176",
+    "nombre": "togetic",
+    "imagen": "/images/176.png",
+    "tipos": [
+      "fairy",
+      "flying"
+    ],
+    "generacion": 2,
+    "primeraAparicion": "gold",
+    "altura": 0.6,
+    "peso": 3.2
+  },
+  {
+    "apiId": "177",
+    "nombre": "natu",
+    "imagen": "/images/177.png",
+    "tipos": [
+      "psychic",
+      "flying"
+    ],
+    "generacion": 2,
+    "primeraAparicion": "gold",
+    "altura": 0.2,
+    "peso": 2
+  },
+  {
+    "apiId": "178",
+    "nombre": "xatu",
+    "imagen": "/images/178.png",
+    "tipos": [
+      "psychic",
+      "flying"
+    ],
+    "generacion": 2,
+    "primeraAparicion": "gold",
+    "altura": 1.5,
+    "peso": 15
+  },
+  {
+    "apiId": "179",
+    "nombre": "mareep",
+    "imagen": "/images/179.png",
+    "tipos": [
+      "electric"
+    ],
+    "generacion": 2,
+    "primeraAparicion": "gold",
+    "altura": 0.6,
+    "peso": 7.8
+  },
+  {
+    "apiId": "180",
+    "nombre": "flaaffy",
+    "imagen": "/images/180.png",
+    "tipos": [
+      "electric"
+    ],
+    "generacion": 2,
+    "primeraAparicion": "gold",
+    "altura": 0.8,
+    "peso": 13.3
+  },
+  {
+    "apiId": "181",
+    "nombre": "ampharos",
+    "imagen": "/images/181.png",
+    "tipos": [
+      "electric"
+    ],
+    "generacion": 2,
+    "primeraAparicion": "gold",
+    "altura": 1.4,
+    "peso": 61.5
+  },
+  {
+    "apiId": "182",
+    "nombre": "bellossom",
+    "imagen": "/images/182.png",
+    "tipos": [
+      "grass"
+    ],
+    "generacion": 2,
+    "primeraAparicion": "gold",
+    "altura": 0.4,
+    "peso": 5.8
+  },
+  {
+    "apiId": "183",
+    "nombre": "marill",
+    "imagen": "/images/183.png",
+    "tipos": [
+      "water",
+      "fairy"
+    ],
+    "generacion": 2,
+    "primeraAparicion": "gold",
+    "altura": 0.4,
+    "peso": 8.5
+  },
+  {
+    "apiId": "184",
+    "nombre": "azumarill",
+    "imagen": "/images/184.png",
+    "tipos": [
+      "water",
+      "fairy"
+    ],
+    "generacion": 2,
+    "primeraAparicion": "gold",
+    "altura": 0.8,
+    "peso": 28.5
+  },
+  {
+    "apiId": "185",
+    "nombre": "sudowoodo",
+    "imagen": "/images/185.png",
+    "tipos": [
+      "rock"
+    ],
+    "generacion": 2,
+    "primeraAparicion": "gold",
+    "altura": 1.2,
+    "peso": 38
+  },
+  {
+    "apiId": "186",
+    "nombre": "politoed",
+    "imagen": "/images/186.png",
+    "tipos": [
+      "water"
+    ],
+    "generacion": 2,
+    "primeraAparicion": "gold",
+    "altura": 1.1,
+    "peso": 33.9
+  },
+  {
+    "apiId": "187",
+    "nombre": "hoppip",
+    "imagen": "/images/187.png",
+    "tipos": [
+      "grass",
+      "flying"
+    ],
+    "generacion": 2,
+    "primeraAparicion": "gold",
+    "altura": 0.4,
+    "peso": 0.5
+  },
+  {
+    "apiId": "188",
+    "nombre": "skiploom",
+    "imagen": "/images/188.png",
+    "tipos": [
+      "grass",
+      "flying"
+    ],
+    "generacion": 2,
+    "primeraAparicion": "gold",
+    "altura": 0.6,
+    "peso": 1
+  },
+  {
+    "apiId": "189",
+    "nombre": "jumpluff",
+    "imagen": "/images/189.png",
+    "tipos": [
+      "grass",
+      "flying"
+    ],
+    "generacion": 2,
+    "primeraAparicion": "gold",
+    "altura": 0.8,
+    "peso": 3
+  },
+  {
+    "apiId": "190",
+    "nombre": "aipom",
+    "imagen": "/images/190.png",
+    "tipos": [
+      "normal"
+    ],
+    "generacion": 2,
+    "primeraAparicion": "gold",
+    "altura": 0.8,
+    "peso": 11.5
+  },
+  {
+    "apiId": "191",
+    "nombre": "sunkern",
+    "imagen": "/images/191.png",
+    "tipos": [
+      "grass"
+    ],
+    "generacion": 2,
+    "primeraAparicion": "gold",
+    "altura": 0.3,
+    "peso": 1.8
+  },
+  {
+    "apiId": "192",
+    "nombre": "sunflora",
+    "imagen": "/images/192.png",
+    "tipos": [
+      "grass"
+    ],
+    "generacion": 2,
+    "primeraAparicion": "gold",
+    "altura": 0.8,
+    "peso": 8.5
+  },
+  {
+    "apiId": "193",
+    "nombre": "yanma",
+    "imagen": "/images/193.png",
+    "tipos": [
+      "bug",
+      "flying"
+    ],
+    "generacion": 2,
+    "primeraAparicion": "gold",
+    "altura": 1.2,
+    "peso": 38
+  },
+  {
+    "apiId": "194",
+    "nombre": "wooper",
+    "imagen": "/images/194.png",
+    "tipos": [
+      "water",
+      "ground"
+    ],
+    "generacion": 2,
+    "primeraAparicion": "gold",
+    "altura": 0.4,
+    "peso": 8.5
+  },
+  {
+    "apiId": "195",
+    "nombre": "quagsire",
+    "imagen": "/images/195.png",
+    "tipos": [
+      "water",
+      "ground"
+    ],
+    "generacion": 2,
+    "primeraAparicion": "gold",
+    "altura": 1.4,
+    "peso": 75
+  },
+  {
+    "apiId": "196",
+    "nombre": "espeon",
+    "imagen": "/images/196.png",
+    "tipos": [
+      "psychic"
+    ],
+    "generacion": 2,
+    "primeraAparicion": "gold",
+    "altura": 0.9,
+    "peso": 26.5
+  },
+  {
+    "apiId": "197",
+    "nombre": "umbreon",
+    "imagen": "/images/197.png",
+    "tipos": [
+      "dark"
+    ],
+    "generacion": 2,
+    "primeraAparicion": "gold",
+    "altura": 1,
+    "peso": 27
+  },
+  {
+    "apiId": "198",
+    "nombre": "murkrow",
+    "imagen": "/images/198.png",
+    "tipos": [
+      "dark",
+      "flying"
+    ],
+    "generacion": 2,
+    "primeraAparicion": "gold",
+    "altura": 0.5,
+    "peso": 2.1
+  },
+  {
+    "apiId": "199",
+    "nombre": "slowking",
+    "imagen": "/images/199.png",
+    "tipos": [
+      "water",
+      "psychic"
+    ],
+    "generacion": 2,
+    "primeraAparicion": "gold",
+    "altura": 2,
+    "peso": 79.5
+  },
+  {
+    "apiId": "200",
+    "nombre": "misdreavus",
+    "imagen": "/images/200.png",
+    "tipos": [
+      "ghost"
+    ],
+    "generacion": 2,
+    "primeraAparicion": "gold",
+    "altura": 0.7,
+    "peso": 1
+  },
+  {
+    "apiId": "201",
+    "nombre": "unown",
+    "imagen": "/images/201.png",
+    "tipos": [
+      "psychic"
+    ],
+    "generacion": 2,
+    "primeraAparicion": "gold",
+    "altura": 0.5,
+    "peso": 5
+  },
+  {
+    "apiId": "202",
+    "nombre": "wobbuffet",
+    "imagen": "/images/202.png",
+    "tipos": [
+      "psychic"
+    ],
+    "generacion": 2,
+    "primeraAparicion": "gold",
+    "altura": 1.3,
+    "peso": 28.5
+  },
+  {
+    "apiId": "203",
+    "nombre": "girafarig",
+    "imagen": "/images/203.png",
+    "tipos": [
+      "normal",
+      "psychic"
+    ],
+    "generacion": 2,
+    "primeraAparicion": "gold",
+    "altura": 1.5,
+    "peso": 41.5
+  },
+  {
+    "apiId": "204",
+    "nombre": "pineco",
+    "imagen": "/images/204.png",
+    "tipos": [
+      "bug"
+    ],
+    "generacion": 2,
+    "primeraAparicion": "gold",
+    "altura": 0.6,
+    "peso": 7.2
+  },
+  {
+    "apiId": "205",
+    "nombre": "forretress",
+    "imagen": "/images/205.png",
+    "tipos": [
+      "bug",
+      "steel"
+    ],
+    "generacion": 2,
+    "primeraAparicion": "gold",
+    "altura": 1.2,
+    "peso": 125.8
+  },
+  {
+    "apiId": "206",
+    "nombre": "dunsparce",
+    "imagen": "/images/206.png",
+    "tipos": [
+      "normal"
+    ],
+    "generacion": 2,
+    "primeraAparicion": "gold",
+    "altura": 1.5,
+    "peso": 14
+  },
+  {
+    "apiId": "207",
+    "nombre": "gligar",
+    "imagen": "/images/207.png",
+    "tipos": [
+      "ground",
+      "flying"
+    ],
+    "generacion": 2,
+    "primeraAparicion": "gold",
+    "altura": 1.1,
+    "peso": 64.8
+  },
+  {
+    "apiId": "208",
+    "nombre": "steelix",
+    "imagen": "/images/208.png",
+    "tipos": [
+      "steel",
+      "ground"
+    ],
+    "generacion": 2,
+    "primeraAparicion": "gold",
+    "altura": 9.2,
+    "peso": 400
+  },
+  {
+    "apiId": "209",
+    "nombre": "snubbull",
+    "imagen": "/images/209.png",
+    "tipos": [
+      "fairy"
+    ],
+    "generacion": 2,
+    "primeraAparicion": "gold",
+    "altura": 0.6,
+    "peso": 7.8
+  },
+  {
+    "apiId": "210",
+    "nombre": "granbull",
+    "imagen": "/images/210.png",
+    "tipos": [
+      "fairy"
+    ],
+    "generacion": 2,
+    "primeraAparicion": "gold",
+    "altura": 1.4,
+    "peso": 48.7
+  },
+  {
+    "apiId": "211",
+    "nombre": "qwilfish",
+    "imagen": "/images/211.png",
+    "tipos": [
+      "water",
+      "poison"
+    ],
+    "generacion": 2,
+    "primeraAparicion": "gold",
+    "altura": 0.5,
+    "peso": 3.9
+  },
+  {
+    "apiId": "212",
+    "nombre": "scizor",
+    "imagen": "/images/212.png",
+    "tipos": [
+      "bug",
+      "steel"
+    ],
+    "generacion": 2,
+    "primeraAparicion": "gold",
+    "altura": 1.8,
+    "peso": 118
+  },
+  {
+    "apiId": "213",
+    "nombre": "shuckle",
+    "imagen": "/images/213.png",
+    "tipos": [
+      "bug",
+      "rock"
+    ],
+    "generacion": 2,
+    "primeraAparicion": "gold",
+    "altura": 0.6,
+    "peso": 20.5
+  },
+  {
+    "apiId": "214",
+    "nombre": "heracross",
+    "imagen": "/images/214.png",
+    "tipos": [
+      "bug",
+      "fighting"
+    ],
+    "generacion": 2,
+    "primeraAparicion": "gold",
+    "altura": 1.5,
+    "peso": 54
+  },
+  {
+    "apiId": "215",
+    "nombre": "sneasel",
+    "imagen": "/images/215.png",
+    "tipos": [
+      "dark",
+      "ice"
+    ],
+    "generacion": 2,
+    "primeraAparicion": "gold",
+    "altura": 0.9,
+    "peso": 28
+  },
+  {
+    "apiId": "216",
+    "nombre": "teddiursa",
+    "imagen": "/images/216.png",
+    "tipos": [
+      "normal"
+    ],
+    "generacion": 2,
+    "primeraAparicion": "gold",
+    "altura": 0.6,
+    "peso": 8.8
+  },
+  {
+    "apiId": "217",
+    "nombre": "ursaring",
+    "imagen": "/images/217.png",
+    "tipos": [
+      "normal"
+    ],
+    "generacion": 2,
+    "primeraAparicion": "gold",
+    "altura": 1.8,
+    "peso": 125.8
+  },
+  {
+    "apiId": "218",
+    "nombre": "slugma",
+    "imagen": "/images/218.png",
+    "tipos": [
+      "fire"
+    ],
+    "generacion": 2,
+    "primeraAparicion": "gold",
+    "altura": 0.7,
+    "peso": 35
+  },
+  {
+    "apiId": "219",
+    "nombre": "magcargo",
+    "imagen": "/images/219.png",
+    "tipos": [
+      "fire",
+      "rock"
+    ],
+    "generacion": 2,
+    "primeraAparicion": "gold",
+    "altura": 0.8,
+    "peso": 55
+  },
+  {
+    "apiId": "220",
+    "nombre": "swinub",
+    "imagen": "/images/220.png",
+    "tipos": [
+      "ice",
+      "ground"
+    ],
+    "generacion": 2,
+    "primeraAparicion": "gold",
+    "altura": 0.4,
+    "peso": 6.5
+  },
+  {
+    "apiId": "221",
+    "nombre": "piloswine",
+    "imagen": "/images/221.png",
+    "tipos": [
+      "ice",
+      "ground"
+    ],
+    "generacion": 2,
+    "primeraAparicion": "gold",
+    "altura": 1.1,
+    "peso": 55.8
+  },
+  {
+    "apiId": "222",
+    "nombre": "corsola",
+    "imagen": "/images/222.png",
+    "tipos": [
+      "water",
+      "rock"
+    ],
+    "generacion": 2,
+    "primeraAparicion": "gold",
+    "altura": 0.6,
+    "peso": 5
+  },
+  {
+    "apiId": "223",
+    "nombre": "remoraid",
+    "imagen": "/images/223.png",
+    "tipos": [
+      "water"
+    ],
+    "generacion": 2,
+    "primeraAparicion": "gold",
+    "altura": 0.6,
+    "peso": 12
+  },
+  {
+    "apiId": "224",
+    "nombre": "octillery",
+    "imagen": "/images/224.png",
+    "tipos": [
+      "water"
+    ],
+    "generacion": 2,
+    "primeraAparicion": "gold",
+    "altura": 0.9,
+    "peso": 28.5
+  },
+  {
+    "apiId": "225",
+    "nombre": "delibird",
+    "imagen": "/images/225.png",
+    "tipos": [
+      "ice",
+      "flying"
+    ],
+    "generacion": 2,
+    "primeraAparicion": "gold",
+    "altura": 0.9,
+    "peso": 16
+  },
+  {
+    "apiId": "226",
+    "nombre": "mantine",
+    "imagen": "/images/226.png",
+    "tipos": [
+      "water",
+      "flying"
+    ],
+    "generacion": 2,
+    "primeraAparicion": "gold",
+    "altura": 2.1,
+    "peso": 220
+  },
+  {
+    "apiId": "227",
+    "nombre": "skarmory",
+    "imagen": "/images/227.png",
+    "tipos": [
+      "steel",
+      "flying"
+    ],
+    "generacion": 2,
+    "primeraAparicion": "gold",
+    "altura": 1.7,
+    "peso": 50.5
+  },
+  {
+    "apiId": "228",
+    "nombre": "houndour",
+    "imagen": "/images/228.png",
+    "tipos": [
+      "dark",
+      "fire"
+    ],
+    "generacion": 2,
+    "primeraAparicion": "gold",
+    "altura": 0.6,
+    "peso": 10.8
+  },
+  {
+    "apiId": "229",
+    "nombre": "houndoom",
+    "imagen": "/images/229.png",
+    "tipos": [
+      "dark",
+      "fire"
+    ],
+    "generacion": 2,
+    "primeraAparicion": "gold",
+    "altura": 1.4,
+    "peso": 35
+  },
+  {
+    "apiId": "230",
+    "nombre": "kingdra",
+    "imagen": "/images/230.png",
+    "tipos": [
+      "water",
+      "dragon"
+    ],
+    "generacion": 2,
+    "primeraAparicion": "gold",
+    "altura": 1.8,
+    "peso": 152
+  },
+  {
+    "apiId": "231",
+    "nombre": "phanpy",
+    "imagen": "/images/231.png",
+    "tipos": [
+      "ground"
+    ],
+    "generacion": 2,
+    "primeraAparicion": "gold",
+    "altura": 0.5,
+    "peso": 33.5
+  },
+  {
+    "apiId": "232",
+    "nombre": "donphan",
+    "imagen": "/images/232.png",
+    "tipos": [
+      "ground"
+    ],
+    "generacion": 2,
+    "primeraAparicion": "gold",
+    "altura": 1.1,
+    "peso": 120
+  },
+  {
+    "apiId": "233",
+    "nombre": "porygon2",
+    "imagen": "/images/233.png",
+    "tipos": [
+      "normal"
+    ],
+    "generacion": 2,
+    "primeraAparicion": "gold",
+    "altura": 0.6,
+    "peso": 32.5
+  },
+  {
+    "apiId": "234",
+    "nombre": "stantler",
+    "imagen": "/images/234.png",
+    "tipos": [
+      "normal"
+    ],
+    "generacion": 2,
+    "primeraAparicion": "gold",
+    "altura": 1.4,
+    "peso": 71.2
+  },
+  {
+    "apiId": "235",
+    "nombre": "smeargle",
+    "imagen": "/images/235.png",
+    "tipos": [
+      "normal"
+    ],
+    "generacion": 2,
+    "primeraAparicion": "gold",
+    "altura": 1.2,
+    "peso": 58
+  },
+  {
+    "apiId": "236",
+    "nombre": "tyrogue",
+    "imagen": "/images/236.png",
+    "tipos": [
+      "fighting"
+    ],
+    "generacion": 2,
+    "primeraAparicion": "gold",
+    "altura": 0.7,
+    "peso": 21
+  },
+  {
+    "apiId": "237",
+    "nombre": "hitmontop",
+    "imagen": "/images/237.png",
+    "tipos": [
+      "fighting"
+    ],
+    "generacion": 2,
+    "primeraAparicion": "gold",
+    "altura": 1.4,
+    "peso": 48
+  },
+  {
+    "apiId": "238",
+    "nombre": "smoochum",
+    "imagen": "/images/238.png",
+    "tipos": [
+      "ice",
+      "psychic"
+    ],
+    "generacion": 2,
+    "primeraAparicion": "gold",
+    "altura": 0.4,
+    "peso": 6
+  },
+  {
+    "apiId": "239",
+    "nombre": "elekid",
+    "imagen": "/images/239.png",
+    "tipos": [
+      "electric"
+    ],
+    "generacion": 2,
+    "primeraAparicion": "gold",
+    "altura": 0.6,
+    "peso": 23.5
+  },
+  {
+    "apiId": "240",
+    "nombre": "magby",
+    "imagen": "/images/240.png",
+    "tipos": [
+      "fire"
+    ],
+    "generacion": 2,
+    "primeraAparicion": "gold",
+    "altura": 0.7,
+    "peso": 21.4
+  },
+  {
+    "apiId": "241",
+    "nombre": "miltank",
+    "imagen": "/images/241.png",
+    "tipos": [
+      "normal"
+    ],
+    "generacion": 2,
+    "primeraAparicion": "gold",
+    "altura": 1.2,
+    "peso": 75.5
+  },
+  {
+    "apiId": "242",
+    "nombre": "blissey",
+    "imagen": "/images/242.png",
+    "tipos": [
+      "normal"
+    ],
+    "generacion": 2,
+    "primeraAparicion": "gold",
+    "altura": 1.5,
+    "peso": 46.8
+  },
+  {
+    "apiId": "243",
+    "nombre": "raikou",
+    "imagen": "/images/243.png",
+    "tipos": [
+      "electric"
+    ],
+    "generacion": 2,
+    "primeraAparicion": "gold",
+    "altura": 1.9,
+    "peso": 178
+  },
+  {
+    "apiId": "244",
+    "nombre": "entei",
+    "imagen": "/images/244.png",
+    "tipos": [
+      "fire"
+    ],
+    "generacion": 2,
+    "primeraAparicion": "gold",
+    "altura": 2.1,
+    "peso": 198
+  },
+  {
+    "apiId": "245",
+    "nombre": "suicune",
+    "imagen": "/images/245.png",
+    "tipos": [
+      "water"
+    ],
+    "generacion": 2,
+    "primeraAparicion": "gold",
+    "altura": 2,
+    "peso": 187
+  },
+  {
+    "apiId": "246",
+    "nombre": "larvitar",
+    "imagen": "/images/246.png",
+    "tipos": [
+      "rock",
+      "ground"
+    ],
+    "generacion": 2,
+    "primeraAparicion": "gold",
+    "altura": 0.6,
+    "peso": 72
+  },
+  {
+    "apiId": "247",
+    "nombre": "pupitar",
+    "imagen": "/images/247.png",
+    "tipos": [
+      "rock",
+      "ground"
+    ],
+    "generacion": 2,
+    "primeraAparicion": "gold",
+    "altura": 1.2,
+    "peso": 152
+  },
+  {
+    "apiId": "248",
+    "nombre": "tyranitar",
+    "imagen": "/images/248.png",
+    "tipos": [
+      "rock",
+      "dark"
+    ],
+    "generacion": 2,
+    "primeraAparicion": "gold",
+    "altura": 2,
+    "peso": 202
+  },
+  {
+    "apiId": "249",
+    "nombre": "lugia",
+    "imagen": "/images/249.png",
+    "tipos": [
+      "psychic",
+      "flying"
+    ],
+    "generacion": 2,
+    "primeraAparicion": "gold",
+    "altura": 5.2,
+    "peso": 216
+  },
+  {
+    "apiId": "250",
+    "nombre": "ho-oh",
+    "imagen": "/images/250.png",
+    "tipos": [
+      "fire",
+      "flying"
+    ],
+    "generacion": 2,
+    "primeraAparicion": "gold",
+    "altura": 3.8,
+    "peso": 199
+  },
+  {
+    "apiId": "251",
+    "nombre": "celebi",
+    "imagen": "/images/251.png",
+    "tipos": [
+      "psychic",
+      "grass"
+    ],
+    "generacion": 2,
+    "primeraAparicion": "gold",
+    "altura": 0.6,
+    "peso": 5
+  },
+  {
+    "apiId": "252",
+    "nombre": "treecko",
+    "imagen": "/images/252.png",
+    "tipos": [
+      "grass"
+    ],
+    "generacion": 3,
+    "primeraAparicion": "ruby",
+    "altura": 0.5,
+    "peso": 5
+  },
+  {
+    "apiId": "253",
+    "nombre": "grovyle",
+    "imagen": "/images/253.png",
+    "tipos": [
+      "grass"
+    ],
+    "generacion": 3,
+    "primeraAparicion": "ruby",
+    "altura": 0.9,
+    "peso": 21.6
+  },
+  {
+    "apiId": "254",
+    "nombre": "sceptile",
+    "imagen": "/images/254.png",
+    "tipos": [
+      "grass"
+    ],
+    "generacion": 3,
+    "primeraAparicion": "ruby",
+    "altura": 1.7,
+    "peso": 52.2
+  },
+  {
+    "apiId": "255",
+    "nombre": "torchic",
+    "imagen": "/images/255.png",
+    "tipos": [
+      "fire"
+    ],
+    "generacion": 3,
+    "primeraAparicion": "ruby",
+    "altura": 0.4,
+    "peso": 2.5
+  },
+  {
+    "apiId": "256",
+    "nombre": "combusken",
+    "imagen": "/images/256.png",
+    "tipos": [
+      "fire",
+      "fighting"
+    ],
+    "generacion": 3,
+    "primeraAparicion": "ruby",
+    "altura": 0.9,
+    "peso": 19.5
+  },
+  {
+    "apiId": "257",
+    "nombre": "blaziken",
+    "imagen": "/images/257.png",
+    "tipos": [
+      "fire",
+      "fighting"
+    ],
+    "generacion": 3,
+    "primeraAparicion": "ruby",
+    "altura": 1.9,
+    "peso": 52
+  },
+  {
+    "apiId": "258",
+    "nombre": "mudkip",
+    "imagen": "/images/258.png",
+    "tipos": [
+      "water"
+    ],
+    "generacion": 3,
+    "primeraAparicion": "ruby",
+    "altura": 0.4,
+    "peso": 7.6
+  },
+  {
+    "apiId": "259",
+    "nombre": "marshtomp",
+    "imagen": "/images/259.png",
+    "tipos": [
+      "water",
+      "ground"
+    ],
+    "generacion": 3,
+    "primeraAparicion": "ruby",
+    "altura": 0.7,
+    "peso": 28
+  },
+  {
+    "apiId": "260",
+    "nombre": "swampert",
+    "imagen": "/images/260.png",
+    "tipos": [
+      "water",
+      "ground"
+    ],
+    "generacion": 3,
+    "primeraAparicion": "ruby",
+    "altura": 1.5,
+    "peso": 81.9
+  },
+  {
+    "apiId": "261",
+    "nombre": "poochyena",
+    "imagen": "/images/261.png",
+    "tipos": [
+      "dark"
+    ],
+    "generacion": 3,
+    "primeraAparicion": "ruby",
+    "altura": 0.5,
+    "peso": 13.6
+  },
+  {
+    "apiId": "262",
+    "nombre": "mightyena",
+    "imagen": "/images/262.png",
+    "tipos": [
+      "dark"
+    ],
+    "generacion": 3,
+    "primeraAparicion": "ruby",
+    "altura": 1,
+    "peso": 37
+  },
+  {
+    "apiId": "263",
+    "nombre": "zigzagoon",
+    "imagen": "/images/263.png",
+    "tipos": [
+      "normal"
+    ],
+    "generacion": 3,
+    "primeraAparicion": "ruby",
+    "altura": 0.4,
+    "peso": 17.5
+  },
+  {
+    "apiId": "264",
+    "nombre": "linoone",
+    "imagen": "/images/264.png",
+    "tipos": [
+      "normal"
+    ],
+    "generacion": 3,
+    "primeraAparicion": "ruby",
+    "altura": 0.5,
+    "peso": 32.5
+  },
+  {
+    "apiId": "265",
+    "nombre": "wurmple",
+    "imagen": "/images/265.png",
+    "tipos": [
+      "bug"
+    ],
+    "generacion": 3,
+    "primeraAparicion": "ruby",
+    "altura": 0.3,
+    "peso": 3.6
+  },
+  {
+    "apiId": "266",
+    "nombre": "silcoon",
+    "imagen": "/images/266.png",
+    "tipos": [
+      "bug"
+    ],
+    "generacion": 3,
+    "primeraAparicion": "ruby",
+    "altura": 0.6,
+    "peso": 10
+  },
+  {
+    "apiId": "267",
+    "nombre": "beautifly",
+    "imagen": "/images/267.png",
+    "tipos": [
+      "bug",
+      "flying"
+    ],
+    "generacion": 3,
+    "primeraAparicion": "ruby",
+    "altura": 1,
+    "peso": 28.4
+  },
+  {
+    "apiId": "268",
+    "nombre": "cascoon",
+    "imagen": "/images/268.png",
+    "tipos": [
+      "bug"
+    ],
+    "generacion": 3,
+    "primeraAparicion": "ruby",
+    "altura": 0.7,
+    "peso": 11.5
+  },
+  {
+    "apiId": "269",
+    "nombre": "dustox",
+    "imagen": "/images/269.png",
+    "tipos": [
+      "bug",
+      "poison"
+    ],
+    "generacion": 3,
+    "primeraAparicion": "ruby",
+    "altura": 1.2,
+    "peso": 31.6
+  },
+  {
+    "apiId": "270",
+    "nombre": "lotad",
+    "imagen": "/images/270.png",
+    "tipos": [
+      "water",
+      "grass"
+    ],
+    "generacion": 3,
+    "primeraAparicion": "ruby",
+    "altura": 0.5,
+    "peso": 2.6
+  },
+  {
+    "apiId": "271",
+    "nombre": "lombre",
+    "imagen": "/images/271.png",
+    "tipos": [
+      "water",
+      "grass"
+    ],
+    "generacion": 3,
+    "primeraAparicion": "ruby",
+    "altura": 1.2,
+    "peso": 32.5
+  },
+  {
+    "apiId": "272",
+    "nombre": "ludicolo",
+    "imagen": "/images/272.png",
+    "tipos": [
+      "water",
+      "grass"
+    ],
+    "generacion": 3,
+    "primeraAparicion": "ruby",
+    "altura": 1.5,
+    "peso": 55
+  },
+  {
+    "apiId": "273",
+    "nombre": "seedot",
+    "imagen": "/images/273.png",
+    "tipos": [
+      "grass"
+    ],
+    "generacion": 3,
+    "primeraAparicion": "ruby",
+    "altura": 0.5,
+    "peso": 4
+  },
+  {
+    "apiId": "274",
+    "nombre": "nuzleaf",
+    "imagen": "/images/274.png",
+    "tipos": [
+      "grass",
+      "dark"
+    ],
+    "generacion": 3,
+    "primeraAparicion": "ruby",
+    "altura": 1,
+    "peso": 28
+  },
+  {
+    "apiId": "275",
+    "nombre": "shiftry",
+    "imagen": "/images/275.png",
+    "tipos": [
+      "grass",
+      "dark"
+    ],
+    "generacion": 3,
+    "primeraAparicion": "ruby",
+    "altura": 1.3,
+    "peso": 59.6
+  },
+  {
+    "apiId": "276",
+    "nombre": "taillow",
+    "imagen": "/images/276.png",
+    "tipos": [
+      "normal",
+      "flying"
+    ],
+    "generacion": 3,
+    "primeraAparicion": "ruby",
+    "altura": 0.3,
+    "peso": 2.3
+  },
+  {
+    "apiId": "277",
+    "nombre": "swellow",
+    "imagen": "/images/277.png",
+    "tipos": [
+      "normal",
+      "flying"
+    ],
+    "generacion": 3,
+    "primeraAparicion": "ruby",
+    "altura": 0.7,
+    "peso": 19.8
+  },
+  {
+    "apiId": "278",
+    "nombre": "wingull",
+    "imagen": "/images/278.png",
+    "tipos": [
+      "water",
+      "flying"
+    ],
+    "generacion": 3,
+    "primeraAparicion": "ruby",
+    "altura": 0.6,
+    "peso": 9.5
+  },
+  {
+    "apiId": "279",
+    "nombre": "pelipper",
+    "imagen": "/images/279.png",
+    "tipos": [
+      "water",
+      "flying"
+    ],
+    "generacion": 3,
+    "primeraAparicion": "ruby",
+    "altura": 1.2,
+    "peso": 28
+  },
+  {
+    "apiId": "280",
+    "nombre": "ralts",
+    "imagen": "/images/280.png",
+    "tipos": [
+      "psychic",
+      "fairy"
+    ],
+    "generacion": 3,
+    "primeraAparicion": "ruby",
+    "altura": 0.4,
+    "peso": 6.6
+  },
+  {
+    "apiId": "281",
+    "nombre": "kirlia",
+    "imagen": "/images/281.png",
+    "tipos": [
+      "psychic",
+      "fairy"
+    ],
+    "generacion": 3,
+    "primeraAparicion": "ruby",
+    "altura": 0.8,
+    "peso": 20.2
+  },
+  {
+    "apiId": "282",
+    "nombre": "gardevoir",
+    "imagen": "/images/282.png",
+    "tipos": [
+      "psychic",
+      "fairy"
+    ],
+    "generacion": 3,
+    "primeraAparicion": "ruby",
+    "altura": 1.6,
+    "peso": 48.4
+  },
+  {
+    "apiId": "283",
+    "nombre": "surskit",
+    "imagen": "/images/283.png",
+    "tipos": [
+      "bug",
+      "water"
+    ],
+    "generacion": 3,
+    "primeraAparicion": "ruby",
+    "altura": 0.5,
+    "peso": 1.7
+  },
+  {
+    "apiId": "284",
+    "nombre": "masquerain",
+    "imagen": "/images/284.png",
+    "tipos": [
+      "bug",
+      "flying"
+    ],
+    "generacion": 3,
+    "primeraAparicion": "ruby",
+    "altura": 0.8,
+    "peso": 3.6
+  },
+  {
+    "apiId": "285",
+    "nombre": "shroomish",
+    "imagen": "/images/285.png",
+    "tipos": [
+      "grass"
+    ],
+    "generacion": 3,
+    "primeraAparicion": "ruby",
+    "altura": 0.4,
+    "peso": 4.5
+  },
+  {
+    "apiId": "286",
+    "nombre": "breloom",
+    "imagen": "/images/286.png",
+    "tipos": [
+      "grass",
+      "fighting"
+    ],
+    "generacion": 3,
+    "primeraAparicion": "ruby",
+    "altura": 1.2,
+    "peso": 39.2
+  },
+  {
+    "apiId": "287",
+    "nombre": "slakoth",
+    "imagen": "/images/287.png",
+    "tipos": [
+      "normal"
+    ],
+    "generacion": 3,
+    "primeraAparicion": "ruby",
+    "altura": 0.8,
+    "peso": 24
+  },
+  {
+    "apiId": "288",
+    "nombre": "vigoroth",
+    "imagen": "/images/288.png",
+    "tipos": [
+      "normal"
+    ],
+    "generacion": 3,
+    "primeraAparicion": "ruby",
+    "altura": 1.4,
+    "peso": 46.5
+  },
+  {
+    "apiId": "289",
+    "nombre": "slaking",
+    "imagen": "/images/289.png",
+    "tipos": [
+      "normal"
+    ],
+    "generacion": 3,
+    "primeraAparicion": "ruby",
+    "altura": 2,
+    "peso": 130.5
+  },
+  {
+    "apiId": "290",
+    "nombre": "nincada",
+    "imagen": "/images/290.png",
+    "tipos": [
+      "bug",
+      "ground"
+    ],
+    "generacion": 3,
+    "primeraAparicion": "ruby",
+    "altura": 0.5,
+    "peso": 5.5
+  },
+  {
+    "apiId": "291",
+    "nombre": "ninjask",
+    "imagen": "/images/291.png",
+    "tipos": [
+      "bug",
+      "flying"
+    ],
+    "generacion": 3,
+    "primeraAparicion": "ruby",
+    "altura": 0.8,
+    "peso": 12
+  },
+  {
+    "apiId": "292",
+    "nombre": "shedinja",
+    "imagen": "/images/292.png",
+    "tipos": [
+      "bug",
+      "ghost"
+    ],
+    "generacion": 3,
+    "primeraAparicion": "ruby",
+    "altura": 0.8,
+    "peso": 1.2
+  },
+  {
+    "apiId": "293",
+    "nombre": "whismur",
+    "imagen": "/images/293.png",
+    "tipos": [
+      "normal"
+    ],
+    "generacion": 3,
+    "primeraAparicion": "ruby",
+    "altura": 0.6,
+    "peso": 16.3
+  },
+  {
+    "apiId": "294",
+    "nombre": "loudred",
+    "imagen": "/images/294.png",
+    "tipos": [
+      "normal"
+    ],
+    "generacion": 3,
+    "primeraAparicion": "ruby",
+    "altura": 1,
+    "peso": 40.5
+  },
+  {
+    "apiId": "295",
+    "nombre": "exploud",
+    "imagen": "/images/295.png",
+    "tipos": [
+      "normal"
+    ],
+    "generacion": 3,
+    "primeraAparicion": "ruby",
+    "altura": 1.5,
+    "peso": 84
+  },
+  {
+    "apiId": "296",
+    "nombre": "makuhita",
+    "imagen": "/images/296.png",
+    "tipos": [
+      "fighting"
+    ],
+    "generacion": 3,
+    "primeraAparicion": "ruby",
+    "altura": 1,
+    "peso": 86.4
+  },
+  {
+    "apiId": "297",
+    "nombre": "hariyama",
+    "imagen": "/images/297.png",
+    "tipos": [
+      "fighting"
+    ],
+    "generacion": 3,
+    "primeraAparicion": "ruby",
+    "altura": 2.3,
+    "peso": 253.8
+  },
+  {
+    "apiId": "298",
+    "nombre": "azurill",
+    "imagen": "/images/298.png",
+    "tipos": [
+      "normal",
+      "fairy"
+    ],
+    "generacion": 3,
+    "primeraAparicion": "ruby",
+    "altura": 0.2,
+    "peso": 2
+  },
+  {
+    "apiId": "299",
+    "nombre": "nosepass",
+    "imagen": "/images/299.png",
+    "tipos": [
+      "rock"
+    ],
+    "generacion": 3,
+    "primeraAparicion": "ruby",
+    "altura": 1,
+    "peso": 97
+  },
+  {
+    "apiId": "300",
+    "nombre": "skitty",
+    "imagen": "/images/300.png",
+    "tipos": [
+      "normal"
+    ],
+    "generacion": 3,
+    "primeraAparicion": "ruby",
+    "altura": 0.6,
+    "peso": 11
+  },
+  {
+    "apiId": "301",
+    "nombre": "delcatty",
+    "imagen": "/images/301.png",
+    "tipos": [
+      "normal"
+    ],
+    "generacion": 3,
+    "primeraAparicion": "ruby",
+    "altura": 1.1,
+    "peso": 32.6
+  },
+  {
+    "apiId": "302",
+    "nombre": "sableye",
+    "imagen": "/images/302.png",
+    "tipos": [
+      "dark",
+      "ghost"
+    ],
+    "generacion": 3,
+    "primeraAparicion": "ruby",
+    "altura": 0.5,
+    "peso": 11
+  },
+  {
+    "apiId": "303",
+    "nombre": "mawile",
+    "imagen": "/images/303.png",
+    "tipos": [
+      "steel",
+      "fairy"
+    ],
+    "generacion": 3,
+    "primeraAparicion": "ruby",
+    "altura": 0.6,
+    "peso": 11.5
+  },
+  {
+    "apiId": "304",
+    "nombre": "aron",
+    "imagen": "/images/304.png",
+    "tipos": [
+      "steel",
+      "rock"
+    ],
+    "generacion": 3,
+    "primeraAparicion": "ruby",
+    "altura": 0.4,
+    "peso": 60
+  },
+  {
+    "apiId": "305",
+    "nombre": "lairon",
+    "imagen": "/images/305.png",
+    "tipos": [
+      "steel",
+      "rock"
+    ],
+    "generacion": 3,
+    "primeraAparicion": "ruby",
+    "altura": 0.9,
+    "peso": 120
+  },
+  {
+    "apiId": "306",
+    "nombre": "aggron",
+    "imagen": "/images/306.png",
+    "tipos": [
+      "steel",
+      "rock"
+    ],
+    "generacion": 3,
+    "primeraAparicion": "ruby",
+    "altura": 2.1,
+    "peso": 360
+  },
+  {
+    "apiId": "307",
+    "nombre": "meditite",
+    "imagen": "/images/307.png",
+    "tipos": [
+      "fighting",
+      "psychic"
+    ],
+    "generacion": 3,
+    "primeraAparicion": "ruby",
+    "altura": 0.6,
+    "peso": 11.2
+  },
+  {
+    "apiId": "308",
+    "nombre": "medicham",
+    "imagen": "/images/308.png",
+    "tipos": [
+      "fighting",
+      "psychic"
+    ],
+    "generacion": 3,
+    "primeraAparicion": "ruby",
+    "altura": 1.3,
+    "peso": 31.5
+  },
+  {
+    "apiId": "309",
+    "nombre": "electrike",
+    "imagen": "/images/309.png",
+    "tipos": [
+      "electric"
+    ],
+    "generacion": 3,
+    "primeraAparicion": "ruby",
+    "altura": 0.6,
+    "peso": 15.2
+  },
+  {
+    "apiId": "310",
+    "nombre": "manectric",
+    "imagen": "/images/310.png",
+    "tipos": [
+      "electric"
+    ],
+    "generacion": 3,
+    "primeraAparicion": "ruby",
+    "altura": 1.5,
+    "peso": 40.2
+  },
+  {
+    "apiId": "311",
+    "nombre": "plusle",
+    "imagen": "/images/311.png",
+    "tipos": [
+      "electric"
+    ],
+    "generacion": 3,
+    "primeraAparicion": "ruby",
+    "altura": 0.4,
+    "peso": 4.2
+  },
+  {
+    "apiId": "312",
+    "nombre": "minun",
+    "imagen": "/images/312.png",
+    "tipos": [
+      "electric"
+    ],
+    "generacion": 3,
+    "primeraAparicion": "ruby",
+    "altura": 0.4,
+    "peso": 4.2
+  },
+  {
+    "apiId": "313",
+    "nombre": "volbeat",
+    "imagen": "/images/313.png",
+    "tipos": [
+      "bug"
+    ],
+    "generacion": 3,
+    "primeraAparicion": "ruby",
+    "altura": 0.7,
+    "peso": 17.7
+  },
+  {
+    "apiId": "314",
+    "nombre": "illumise",
+    "imagen": "/images/314.png",
+    "tipos": [
+      "bug"
+    ],
+    "generacion": 3,
+    "primeraAparicion": "ruby",
+    "altura": 0.6,
+    "peso": 17.7
+  },
+  {
+    "apiId": "315",
+    "nombre": "roselia",
+    "imagen": "/images/315.png",
+    "tipos": [
+      "grass",
+      "poison"
+    ],
+    "generacion": 3,
+    "primeraAparicion": "ruby",
+    "altura": 0.3,
+    "peso": 2
+  },
+  {
+    "apiId": "316",
+    "nombre": "gulpin",
+    "imagen": "/images/316.png",
+    "tipos": [
+      "poison"
+    ],
+    "generacion": 3,
+    "primeraAparicion": "ruby",
+    "altura": 0.4,
+    "peso": 10.3
+  },
+  {
+    "apiId": "317",
+    "nombre": "swalot",
+    "imagen": "/images/317.png",
+    "tipos": [
+      "poison"
+    ],
+    "generacion": 3,
+    "primeraAparicion": "ruby",
+    "altura": 1.7,
+    "peso": 80
+  },
+  {
+    "apiId": "318",
+    "nombre": "carvanha",
+    "imagen": "/images/318.png",
+    "tipos": [
+      "water",
+      "dark"
+    ],
+    "generacion": 3,
+    "primeraAparicion": "ruby",
+    "altura": 0.8,
+    "peso": 20.8
+  },
+  {
+    "apiId": "319",
+    "nombre": "sharpedo",
+    "imagen": "/images/319.png",
+    "tipos": [
+      "water",
+      "dark"
+    ],
+    "generacion": 3,
+    "primeraAparicion": "ruby",
+    "altura": 1.8,
+    "peso": 88.8
+  },
+  {
+    "apiId": "320",
+    "nombre": "wailmer",
+    "imagen": "/images/320.png",
+    "tipos": [
+      "water"
+    ],
+    "generacion": 3,
+    "primeraAparicion": "ruby",
+    "altura": 2,
+    "peso": 130
+  },
+  {
+    "apiId": "321",
+    "nombre": "wailord",
+    "imagen": "/images/321.png",
+    "tipos": [
+      "water"
+    ],
+    "generacion": 3,
+    "primeraAparicion": "ruby",
+    "altura": 14.5,
+    "peso": 398
+  },
+  {
+    "apiId": "322",
+    "nombre": "numel",
+    "imagen": "/images/322.png",
+    "tipos": [
+      "fire",
+      "ground"
+    ],
+    "generacion": 3,
+    "primeraAparicion": "ruby",
+    "altura": 0.7,
+    "peso": 24
+  },
+  {
+    "apiId": "323",
+    "nombre": "camerupt",
+    "imagen": "/images/323.png",
+    "tipos": [
+      "fire",
+      "ground"
+    ],
+    "generacion": 3,
+    "primeraAparicion": "ruby",
+    "altura": 1.9,
+    "peso": 220
+  },
+  {
+    "apiId": "324",
+    "nombre": "torkoal",
+    "imagen": "/images/324.png",
+    "tipos": [
+      "fire"
+    ],
+    "generacion": 3,
+    "primeraAparicion": "ruby",
+    "altura": 0.5,
+    "peso": 80.4
+  },
+  {
+    "apiId": "325",
+    "nombre": "spoink",
+    "imagen": "/images/325.png",
+    "tipos": [
+      "psychic"
+    ],
+    "generacion": 3,
+    "primeraAparicion": "ruby",
+    "altura": 0.7,
+    "peso": 30.6
+  },
+  {
+    "apiId": "326",
+    "nombre": "grumpig",
+    "imagen": "/images/326.png",
+    "tipos": [
+      "psychic"
+    ],
+    "generacion": 3,
+    "primeraAparicion": "ruby",
+    "altura": 0.9,
+    "peso": 71.5
+  },
+  {
+    "apiId": "327",
+    "nombre": "spinda",
+    "imagen": "/images/327.png",
+    "tipos": [
+      "normal"
+    ],
+    "generacion": 3,
+    "primeraAparicion": "ruby",
+    "altura": 1.1,
+    "peso": 5
+  },
+  {
+    "apiId": "328",
+    "nombre": "trapinch",
+    "imagen": "/images/328.png",
+    "tipos": [
+      "ground"
+    ],
+    "generacion": 3,
+    "primeraAparicion": "ruby",
+    "altura": 0.7,
+    "peso": 15
+  },
+  {
+    "apiId": "329",
+    "nombre": "vibrava",
+    "imagen": "/images/329.png",
+    "tipos": [
+      "ground",
+      "dragon"
+    ],
+    "generacion": 3,
+    "primeraAparicion": "ruby",
+    "altura": 1.1,
+    "peso": 15.3
+  },
+  {
+    "apiId": "330",
+    "nombre": "flygon",
+    "imagen": "/images/330.png",
+    "tipos": [
+      "ground",
+      "dragon"
+    ],
+    "generacion": 3,
+    "primeraAparicion": "ruby",
+    "altura": 2,
+    "peso": 82
+  },
+  {
+    "apiId": "331",
+    "nombre": "cacnea",
+    "imagen": "/images/331.png",
+    "tipos": [
+      "grass"
+    ],
+    "generacion": 3,
+    "primeraAparicion": "ruby",
+    "altura": 0.4,
+    "peso": 51.3
+  },
+  {
+    "apiId": "332",
+    "nombre": "cacturne",
+    "imagen": "/images/332.png",
+    "tipos": [
+      "grass",
+      "dark"
+    ],
+    "generacion": 3,
+    "primeraAparicion": "ruby",
+    "altura": 1.3,
+    "peso": 77.4
+  },
+  {
+    "apiId": "333",
+    "nombre": "swablu",
+    "imagen": "/images/333.png",
+    "tipos": [
+      "normal",
+      "flying"
+    ],
+    "generacion": 3,
+    "primeraAparicion": "ruby",
+    "altura": 0.4,
+    "peso": 1.2
+  },
+  {
+    "apiId": "334",
+    "nombre": "altaria",
+    "imagen": "/images/334.png",
+    "tipos": [
+      "dragon",
+      "flying"
+    ],
+    "generacion": 3,
+    "primeraAparicion": "ruby",
+    "altura": 1.1,
+    "peso": 20.6
+  },
+  {
+    "apiId": "335",
+    "nombre": "zangoose",
+    "imagen": "/images/335.png",
+    "tipos": [
+      "normal"
+    ],
+    "generacion": 3,
+    "primeraAparicion": "ruby",
+    "altura": 1.3,
+    "peso": 40.3
+  },
+  {
+    "apiId": "336",
+    "nombre": "seviper",
+    "imagen": "/images/336.png",
+    "tipos": [
+      "poison"
+    ],
+    "generacion": 3,
+    "primeraAparicion": "ruby",
+    "altura": 2.7,
+    "peso": 52.5
+  },
+  {
+    "apiId": "337",
+    "nombre": "lunatone",
+    "imagen": "/images/337.png",
+    "tipos": [
+      "rock",
+      "psychic"
+    ],
+    "generacion": 3,
+    "primeraAparicion": "ruby",
+    "altura": 1,
+    "peso": 168
+  },
+  {
+    "apiId": "338",
+    "nombre": "solrock",
+    "imagen": "/images/338.png",
+    "tipos": [
+      "rock",
+      "psychic"
+    ],
+    "generacion": 3,
+    "primeraAparicion": "ruby",
+    "altura": 1.2,
+    "peso": 154
+  },
+  {
+    "apiId": "339",
+    "nombre": "barboach",
+    "imagen": "/images/339.png",
+    "tipos": [
+      "water",
+      "ground"
+    ],
+    "generacion": 3,
+    "primeraAparicion": "ruby",
+    "altura": 0.4,
+    "peso": 1.9
+  },
+  {
+    "apiId": "340",
+    "nombre": "whiscash",
+    "imagen": "/images/340.png",
+    "tipos": [
+      "water",
+      "ground"
+    ],
+    "generacion": 3,
+    "primeraAparicion": "ruby",
+    "altura": 0.9,
+    "peso": 23.6
+  },
+  {
+    "apiId": "341",
+    "nombre": "corphish",
+    "imagen": "/images/341.png",
+    "tipos": [
+      "water"
+    ],
+    "generacion": 3,
+    "primeraAparicion": "ruby",
+    "altura": 0.6,
+    "peso": 11.5
+  },
+  {
+    "apiId": "342",
+    "nombre": "crawdaunt",
+    "imagen": "/images/342.png",
+    "tipos": [
+      "water",
+      "dark"
+    ],
+    "generacion": 3,
+    "primeraAparicion": "ruby",
+    "altura": 1.1,
+    "peso": 32.8
+  },
+  {
+    "apiId": "343",
+    "nombre": "baltoy",
+    "imagen": "/images/343.png",
+    "tipos": [
+      "ground",
+      "psychic"
+    ],
+    "generacion": 3,
+    "primeraAparicion": "ruby",
+    "altura": 0.5,
+    "peso": 21.5
+  },
+  {
+    "apiId": "344",
+    "nombre": "claydol",
+    "imagen": "/images/344.png",
+    "tipos": [
+      "ground",
+      "psychic"
+    ],
+    "generacion": 3,
+    "primeraAparicion": "ruby",
+    "altura": 1.5,
+    "peso": 108
+  },
+  {
+    "apiId": "345",
+    "nombre": "lileep",
+    "imagen": "/images/345.png",
+    "tipos": [
+      "rock",
+      "grass"
+    ],
+    "generacion": 3,
+    "primeraAparicion": "ruby",
+    "altura": 1,
+    "peso": 23.8
+  },
+  {
+    "apiId": "346",
+    "nombre": "cradily",
+    "imagen": "/images/346.png",
+    "tipos": [
+      "rock",
+      "grass"
+    ],
+    "generacion": 3,
+    "primeraAparicion": "ruby",
+    "altura": 1.5,
+    "peso": 60.4
+  },
+  {
+    "apiId": "347",
+    "nombre": "anorith",
+    "imagen": "/images/347.png",
+    "tipos": [
+      "rock",
+      "bug"
+    ],
+    "generacion": 3,
+    "primeraAparicion": "ruby",
+    "altura": 0.7,
+    "peso": 12.5
+  },
+  {
+    "apiId": "348",
+    "nombre": "armaldo",
+    "imagen": "/images/348.png",
+    "tipos": [
+      "rock",
+      "bug"
+    ],
+    "generacion": 3,
+    "primeraAparicion": "ruby",
+    "altura": 1.5,
+    "peso": 68.2
+  },
+  {
+    "apiId": "349",
+    "nombre": "feebas",
+    "imagen": "/images/349.png",
+    "tipos": [
+      "water"
+    ],
+    "generacion": 3,
+    "primeraAparicion": "ruby",
+    "altura": 0.6,
+    "peso": 7.4
+  },
+  {
+    "apiId": "350",
+    "nombre": "milotic",
+    "imagen": "/images/350.png",
+    "tipos": [
+      "water"
+    ],
+    "generacion": 3,
+    "primeraAparicion": "ruby",
+    "altura": 6.2,
+    "peso": 162
+  },
+  {
+    "apiId": "351",
+    "nombre": "castform",
+    "imagen": "/images/351.png",
+    "tipos": [
+      "normal"
+    ],
+    "generacion": 3,
+    "primeraAparicion": "ruby",
+    "altura": 0.3,
+    "peso": 0.8
+  },
+  {
+    "apiId": "352",
+    "nombre": "kecleon",
+    "imagen": "/images/352.png",
+    "tipos": [
+      "normal"
+    ],
+    "generacion": 3,
+    "primeraAparicion": "ruby",
+    "altura": 1,
+    "peso": 22
+  },
+  {
+    "apiId": "353",
+    "nombre": "shuppet",
+    "imagen": "/images/353.png",
+    "tipos": [
+      "ghost"
+    ],
+    "generacion": 3,
+    "primeraAparicion": "ruby",
+    "altura": 0.6,
+    "peso": 2.3
+  },
+  {
+    "apiId": "354",
+    "nombre": "banette",
+    "imagen": "/images/354.png",
+    "tipos": [
+      "ghost"
+    ],
+    "generacion": 3,
+    "primeraAparicion": "ruby",
+    "altura": 1.1,
+    "peso": 12.5
+  },
+  {
+    "apiId": "355",
+    "nombre": "duskull",
+    "imagen": "/images/355.png",
+    "tipos": [
+      "ghost"
+    ],
+    "generacion": 3,
+    "primeraAparicion": "ruby",
+    "altura": 0.8,
+    "peso": 15
+  },
+  {
+    "apiId": "356",
+    "nombre": "dusclops",
+    "imagen": "/images/356.png",
+    "tipos": [
+      "ghost"
+    ],
+    "generacion": 3,
+    "primeraAparicion": "ruby",
+    "altura": 1.6,
+    "peso": 30.6
+  },
+  {
+    "apiId": "357",
+    "nombre": "tropius",
+    "imagen": "/images/357.png",
+    "tipos": [
+      "grass",
+      "flying"
+    ],
+    "generacion": 3,
+    "primeraAparicion": "ruby",
+    "altura": 2,
+    "peso": 100
+  },
+  {
+    "apiId": "358",
+    "nombre": "chimecho",
+    "imagen": "/images/358.png",
+    "tipos": [
+      "psychic"
+    ],
+    "generacion": 3,
+    "primeraAparicion": "ruby",
+    "altura": 0.6,
+    "peso": 1
+  },
+  {
+    "apiId": "359",
+    "nombre": "absol",
+    "imagen": "/images/359.png",
+    "tipos": [
+      "dark"
+    ],
+    "generacion": 3,
+    "primeraAparicion": "ruby",
+    "altura": 1.2,
+    "peso": 47
+  },
+  {
+    "apiId": "360",
+    "nombre": "wynaut",
+    "imagen": "/images/360.png",
+    "tipos": [
+      "psychic"
+    ],
+    "generacion": 3,
+    "primeraAparicion": "ruby",
+    "altura": 0.6,
+    "peso": 14
+  },
+  {
+    "apiId": "361",
+    "nombre": "snorunt",
+    "imagen": "/images/361.png",
+    "tipos": [
+      "ice"
+    ],
+    "generacion": 3,
+    "primeraAparicion": "ruby",
+    "altura": 0.7,
+    "peso": 16.8
+  },
+  {
+    "apiId": "362",
+    "nombre": "glalie",
+    "imagen": "/images/362.png",
+    "tipos": [
+      "ice"
+    ],
+    "generacion": 3,
+    "primeraAparicion": "ruby",
+    "altura": 1.5,
+    "peso": 256.5
+  },
+  {
+    "apiId": "363",
+    "nombre": "spheal",
+    "imagen": "/images/363.png",
+    "tipos": [
+      "ice",
+      "water"
+    ],
+    "generacion": 3,
+    "primeraAparicion": "ruby",
+    "altura": 0.8,
+    "peso": 39.5
+  },
+  {
+    "apiId": "364",
+    "nombre": "sealeo",
+    "imagen": "/images/364.png",
+    "tipos": [
+      "ice",
+      "water"
+    ],
+    "generacion": 3,
+    "primeraAparicion": "ruby",
+    "altura": 1.1,
+    "peso": 87.6
+  },
+  {
+    "apiId": "365",
+    "nombre": "walrein",
+    "imagen": "/images/365.png",
+    "tipos": [
+      "ice",
+      "water"
+    ],
+    "generacion": 3,
+    "primeraAparicion": "ruby",
+    "altura": 1.4,
+    "peso": 150.6
+  },
+  {
+    "apiId": "366",
+    "nombre": "clamperl",
+    "imagen": "/images/366.png",
+    "tipos": [
+      "water"
+    ],
+    "generacion": 3,
+    "primeraAparicion": "ruby",
+    "altura": 0.4,
+    "peso": 52.5
+  },
+  {
+    "apiId": "367",
+    "nombre": "huntail",
+    "imagen": "/images/367.png",
+    "tipos": [
+      "water"
+    ],
+    "generacion": 3,
+    "primeraAparicion": "ruby",
+    "altura": 1.7,
+    "peso": 27
+  },
+  {
+    "apiId": "368",
+    "nombre": "gorebyss",
+    "imagen": "/images/368.png",
+    "tipos": [
+      "water"
+    ],
+    "generacion": 3,
+    "primeraAparicion": "ruby",
+    "altura": 1.8,
+    "peso": 22.6
+  },
+  {
+    "apiId": "369",
+    "nombre": "relicanth",
+    "imagen": "/images/369.png",
+    "tipos": [
+      "water",
+      "rock"
+    ],
+    "generacion": 3,
+    "primeraAparicion": "ruby",
+    "altura": 1,
+    "peso": 23.4
+  },
+  {
+    "apiId": "370",
+    "nombre": "luvdisc",
+    "imagen": "/images/370.png",
+    "tipos": [
+      "water"
+    ],
+    "generacion": 3,
+    "primeraAparicion": "ruby",
+    "altura": 0.6,
+    "peso": 8.7
+  },
+  {
+    "apiId": "371",
+    "nombre": "bagon",
+    "imagen": "/images/371.png",
+    "tipos": [
+      "dragon"
+    ],
+    "generacion": 3,
+    "primeraAparicion": "ruby",
+    "altura": 0.6,
+    "peso": 42.1
+  },
+  {
+    "apiId": "372",
+    "nombre": "shelgon",
+    "imagen": "/images/372.png",
+    "tipos": [
+      "dragon"
+    ],
+    "generacion": 3,
+    "primeraAparicion": "ruby",
+    "altura": 1.1,
+    "peso": 110.5
+  },
+  {
+    "apiId": "373",
+    "nombre": "salamence",
+    "imagen": "/images/373.png",
+    "tipos": [
+      "dragon",
+      "flying"
+    ],
+    "generacion": 3,
+    "primeraAparicion": "ruby",
+    "altura": 1.5,
+    "peso": 102.6
+  },
+  {
+    "apiId": "374",
+    "nombre": "beldum",
+    "imagen": "/images/374.png",
+    "tipos": [
+      "steel",
+      "psychic"
+    ],
+    "generacion": 3,
+    "primeraAparicion": "ruby",
+    "altura": 0.6,
+    "peso": 95.2
+  },
+  {
+    "apiId": "375",
+    "nombre": "metang",
+    "imagen": "/images/375.png",
+    "tipos": [
+      "steel",
+      "psychic"
+    ],
+    "generacion": 3,
+    "primeraAparicion": "ruby",
+    "altura": 1.2,
+    "peso": 202.5
+  },
+  {
+    "apiId": "376",
+    "nombre": "metagross",
+    "imagen": "/images/376.png",
+    "tipos": [
+      "steel",
+      "psychic"
+    ],
+    "generacion": 3,
+    "primeraAparicion": "ruby",
+    "altura": 1.6,
+    "peso": 550
+  },
+  {
+    "apiId": "377",
+    "nombre": "regirock",
+    "imagen": "/images/377.png",
+    "tipos": [
+      "rock"
+    ],
+    "generacion": 3,
+    "primeraAparicion": "ruby",
+    "altura": 1.7,
+    "peso": 230
+  },
+  {
+    "apiId": "378",
+    "nombre": "regice",
+    "imagen": "/images/378.png",
+    "tipos": [
+      "ice"
+    ],
+    "generacion": 3,
+    "primeraAparicion": "ruby",
+    "altura": 1.8,
+    "peso": 175
+  },
+  {
+    "apiId": "379",
+    "nombre": "registeel",
+    "imagen": "/images/379.png",
+    "tipos": [
+      "steel"
+    ],
+    "generacion": 3,
+    "primeraAparicion": "ruby",
+    "altura": 1.9,
+    "peso": 205
+  },
+  {
+    "apiId": "380",
+    "nombre": "latias",
+    "imagen": "/images/380.png",
+    "tipos": [
+      "dragon",
+      "psychic"
+    ],
+    "generacion": 3,
+    "primeraAparicion": "ruby",
+    "altura": 1.4,
+    "peso": 40
+  },
+  {
+    "apiId": "381",
+    "nombre": "latios",
+    "imagen": "/images/381.png",
+    "tipos": [
+      "dragon",
+      "psychic"
+    ],
+    "generacion": 3,
+    "primeraAparicion": "ruby",
+    "altura": 2,
+    "peso": 60
+  },
+  {
+    "apiId": "382",
+    "nombre": "kyogre",
+    "imagen": "/images/382.png",
+    "tipos": [
+      "water"
+    ],
+    "generacion": 3,
+    "primeraAparicion": "ruby",
+    "altura": 4.5,
+    "peso": 352
+  },
+  {
+    "apiId": "383",
+    "nombre": "groudon",
+    "imagen": "/images/383.png",
+    "tipos": [
+      "ground"
+    ],
+    "generacion": 3,
+    "primeraAparicion": "ruby",
+    "altura": 3.5,
+    "peso": 950
+  },
+  {
+    "apiId": "384",
+    "nombre": "rayquaza",
+    "imagen": "/images/384.png",
+    "tipos": [
+      "dragon",
+      "flying"
+    ],
+    "generacion": 3,
+    "primeraAparicion": "ruby",
+    "altura": 7,
+    "peso": 206.5
+  },
+  {
+    "apiId": "385",
+    "nombre": "jirachi",
+    "imagen": "/images/385.png",
+    "tipos": [
+      "steel",
+      "psychic"
+    ],
+    "generacion": 3,
+    "primeraAparicion": "ruby",
+    "altura": 0.3,
+    "peso": 1.1
+  },
+  {
+    "apiId": "386",
+    "nombre": "deoxys-normal",
+    "imagen": "/images/386.png",
+    "tipos": [
+      "psychic"
+    ],
+    "generacion": 3,
+    "primeraAparicion": "ruby",
+    "altura": 1.7,
+    "peso": 60.8
+  }
+]
